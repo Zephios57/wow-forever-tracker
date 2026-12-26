@@ -1,0 +1,41 @@
+import json, os, urllib.parse, urllib.request, datetime, pathlib, sys
+
+client_id = os.environ["BLIZZARD_CLIENT_ID"]
+client_secret = os.environ["BLIZZARD_CLIENT_SECRET"]
+token_req = urllib.request.Request(
+    "https://oauth.battle.net/token",
+    data=urllib.parse.urlencode({"grant_type": "client_credentials"}).encode(),
+    headers={"Authorization": "Basic " + __import__("base64").b64encode(f"{client_id}:{client_secret}".encode()).decode(),
+             "Content-Type": "application/x-www-form-urlencoded"},
+)
+def get_json(url, token):
+    req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}", "User-Agent": "TooOldForeverRoster/1.0"})
+    with urllib.request.urlopen(req, timeout=30) as response:
+        return json.load(response)
+
+with urllib.request.urlopen(token_req, timeout=30) as response:
+    token_data = json.load(response)
+token = token_data["access_token"]
+url = ("https://eu.api.blizzard.com/data/wow/guild/too-old-forever/roster"
+       "?namespace=profile-forever-eu&locale=fr_FR")
+data = get_json(url, token)
+members = []
+for item in data.get("members", []):
+    character = item.get("character", item)
+    cls = character.get("playable_class") or {}
+    race = character.get("playable_race") or {}
+    rank = item.get("rank")
+    members.append({
+        "name": character.get("name", "Inconnu"),
+        "level": character.get("level"),
+        "className": cls.get("name"),
+        "raceName": race.get("name"),
+        "rank": rank,
+        "rankName": "Maître de guilde" if rank == 0 else (f"Rang {rank}" if rank is not None else None),
+    })
+members.sort(key=lambda p: (-(p["level"] or 0), p["name"].casefold()))
+output = {"guild": "Too Old Forever", "region": "eu",
+          "updatedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+          "members": members}
+pathlib.Path("docs/roster.json").write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+print(f"Roster synchronisé : {len(members)} personnages.")
