@@ -10,8 +10,13 @@ token_req = urllib.request.Request(
 )
 def get_json(url, token):
     req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}", "User-Agent": "TooOldForeverRoster/1.0"})
-    with urllib.request.urlopen(req, timeout=30) as response:
-        return json.load(response)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as response:
+            return json.load(response)
+    except urllib.error.HTTPError as error:
+        details = error.read().decode("utf-8", errors="replace")
+        print(f"Erreur API Blizzard HTTP {error.code} sur {url}: {details}", file=sys.stderr)
+        raise SystemExit(1)
 
 try:
     with urllib.request.urlopen(token_req, timeout=30) as response:
