@@ -13,8 +13,13 @@ def get_json(url, token):
     with urllib.request.urlopen(req, timeout=30) as response:
         return json.load(response)
 
-with urllib.request.urlopen(token_req, timeout=30) as response:
-    token_data = json.load(response)
+try:
+    with urllib.request.urlopen(token_req, timeout=30) as response:
+        token_data = json.load(response)
+except urllib.error.HTTPError as error:
+    details = error.read().decode("utf-8", errors="replace")
+    print(f"Erreur OAuth Blizzard HTTP {error.code}: {details}", file=sys.stderr)
+    raise SystemExit(1)
 token = token_data["access_token"]
 url = ("https://eu.api.blizzard.com/data/wow/guild/too-old-forever/roster"
        "?namespace=profile-forever-eu&locale=fr_FR")
