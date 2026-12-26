@@ -1,7 +1,7 @@
 import json, os, urllib.parse, urllib.request, datetime, pathlib, sys
 
-client_id = os.environ["BLIZZARD_CLIENT_ID"]
-client_secret = os.environ["BLIZZARD_CLIENT_SECRET"]
+client_id = os.environ["BLIZZARD_CLIENT_ID"].strip()
+client_secret = os.environ["BLIZZARD_CLIENT_SECRET"].strip()
 token_req = urllib.request.Request(
     "https://oauth.battle.net/token",
     data=urllib.parse.urlencode({"grant_type": "client_credentials"}).encode(),
