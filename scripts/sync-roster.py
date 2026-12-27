@@ -8,14 +8,18 @@ token_req = urllib.request.Request(
     headers={"Authorization": "Basic " + __import__("base64").b64encode(f"{client_id}:{client_secret}".encode()).decode(),
              "Content-Type": "application/x-www-form-urlencoded"},
 )
-def get_json(url, token):
+def get_json(url, token, optional=False):
     req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}", "User-Agent": "TooOldForeverRoster/1.0"})
     try:
         with urllib.request.urlopen(req, timeout=30) as response:
             return json.load(response)
     except urllib.error.HTTPError as error:
         details = error.read().decode("utf-8", errors="replace")
+        if optional and error.code == 404:
+            return None
         print(f"Erreur API Blizzard HTTP {error.code} sur {url}: {details}", file=sys.stderr)
+        if optional:
+            return None
         raise SystemExit(1)
 
 try:
@@ -37,14 +41,27 @@ data = get_json(roster_url, token)
 members = []
 for item in data.get("members", []):
     character = item.get("character", item)
-    cls = character.get("playable_class") or {}
-    race = character.get("playable_race") or {}
+    cls = character.get("playable_class") or character.get("character_class") or {}
+    race = character.get("playable_race") or character.get("race") or {}
     rank = item.get("rank")
+    name = character.get("name", "Inconnu")
+    slug = character.get("slug") or (f"{name}-{character.get('surname')}".lower() if character.get("surname") else None)
+    portrait = None
+    if slug:
+        media_url = (f"https://eu.api.blizzard.com/profile/wow/character/{urllib.parse.quote(slug)}/character-media"
+                     "?namespace=profile-forever-eu&locale=fr_FR")
+        media = get_json(media_url, token, optional=True)
+        if media:
+            portrait = next((asset.get("value") for asset in media.get("assets", [])
+                             if asset.get("key") in ("avatar", "avatar-sd")), None)
+            if portrait and not portrait.startswith("http"):
+                portrait = "https://" + portrait
     members.append({
-        "name": character.get("name", "Inconnu"),
+        "name": name,
         "level": character.get("level"),
         "className": cls.get("name"),
         "raceName": race.get("name"),
+        "portrait": portrait,
         "rank": rank,
         "rankName": "Maître de guilde" if rank == 0 else (f"Rang {rank}" if rank is not None else None),
     })
