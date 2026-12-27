@@ -1,13 +1,14 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": "2026-12-27T16:01:32.128011+00:00",
+  "updatedAt": "2026-12-27T16:30:15.752882+00:00",
   "members": [
     {
       "name": "Christae",
       "level": 60,
       "className": null,
       "raceName": null,
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/251/1358331-avatar.jpg",
       "rank": 3,
       "rankName": "Rang 3"
     },
@@ -16,6 +17,7 @@
       "level": 60,
       "className": null,
       "raceName": null,
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6939/35/2607907-avatar.jpg",
       "rank": 3,
       "rankName": "Rang 3"
     },
@@ -24,6 +26,7 @@
       "level": 60,
       "className": null,
       "raceName": null,
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/251/9541371-avatar.jpg",
       "rank": 3,
       "rankName": "Rang 3"
     },
@@ -32,6 +35,7 @@
       "level": 60,
       "className": null,
       "raceName": null,
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/10/10167818-avatar.jpg",
       "rank": 0,
       "rankName": "Maître de guilde"
     },
@@ -40,6 +44,7 @@
       "level": 34,
       "className": null,
       "raceName": null,
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6939/144/2608528-avatar.jpg",
       "rank": 3,
       "rankName": "Rang 3"
     }
