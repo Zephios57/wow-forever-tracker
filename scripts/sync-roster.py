@@ -51,23 +51,25 @@ if not roster_url:
     raise SystemExit(1)
 data = get_json(roster_url, token)
 members = []
+
 for item in data.get("members", []):
-            character = item.get("character", item)
-        cls = character.get("playable_class") or character.get("character_class") or {}
-        race = character.get("playable_race") or character.get("race") or {}
+    character = item.get("character", item)
+    cls = character.get("playable_class") or character.get("character_class") or {}
+    race = character.get("playable_race") or character.get("race") or {}
 
-        class_id = cls.get("id") or character.get("class_id")
-        try:
-            class_id = int(class_id) if class_id is not None else None
-        except (TypeError, ValueError):
-            class_id = None
+    class_id = cls.get("id") or character.get("class_id")
+    try:
+        class_id = int(class_id) if class_id is not None else None
+    except (TypeError, ValueError):
+        class_id = None
 
-        class_name = cls.get("name") or class_names.get(class_id)
-        race_name = race.get("name") or race_names.get(race.get("id"))
+    class_name = cls.get("name") or class_names.get(class_id)
+    race_name = race.get("name") or race_names.get(race.get("id"))
     rank = item.get("rank")
     name = character.get("name", "Inconnu")
     slug = character.get("slug") or (f"{name}-{character.get('surname')}".lower() if character.get("surname") else None)
     portrait = None
+
     if slug:
         media_url = (f"https://eu.api.blizzard.com/profile/wow/character/{urllib.parse.quote(slug)}/character-media"
                      "?namespace=profile-forever-eu&locale=fr_FR")
@@ -77,6 +79,7 @@ for item in data.get("members", []):
                              if asset.get("key") in ("avatar", "avatar-sd")), None)
             if portrait and not portrait.startswith("http"):
                 portrait = "https://" + portrait
+
     members.append({
         "name": name,
         "level": character.get("level"),
@@ -86,6 +89,7 @@ for item in data.get("members", []):
         "rank": rank,
         "rankName": "Maître de guilde" if rank == 0 else (f"Rang {rank}" if rank is not None else None),
     })
+
 members.sort(key=lambda p: (-(p["level"] or 0), p["name"].casefold()))
 output = {"guild": "Too Old Forever", "region": "eu",
           "updatedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(),
