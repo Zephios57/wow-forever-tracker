@@ -10,7 +10,7 @@
       "raceName": "Humain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/251/1358331-avatar.jpg",
       "rank": 3,
-      "rankName": "Rang 3"
+      "rankName": "Recrue"
     },
     {
       "name": "Coccinae",
@@ -19,7 +19,7 @@
       "raceName": "Humain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6939/35/2607907-avatar.jpg",
       "rank": 3,
-      "rankName": "Rang 3"
+      "rankName": "Recrue"
     },
     {
       "name": "Shilae",
@@ -28,7 +28,7 @@
       "raceName": "Elfe de la nuit",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/251/9541371-avatar.jpg",
       "rank": 3,
-      "rankName": "Rang 3"
+      "rankName": "Recrue"
     },
     {
       "name": "Zephios",
@@ -46,7 +46,7 @@
       "raceName": "Gnome",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6939/144/2608528-avatar.jpg",
       "rank": 3,
-      "rankName": "Rang 3"
+      "rankName": "Recrue"
     }
   ]
 }
