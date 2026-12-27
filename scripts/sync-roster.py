@@ -82,6 +82,7 @@ for item in data.get("members", []):
 
     members.append({
         "name": name,
+        "armorySlug": slug,
         "level": character.get("level"),
         "className": class_name,
         "raceName": race_name,
