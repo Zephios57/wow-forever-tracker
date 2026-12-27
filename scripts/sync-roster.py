@@ -30,6 +30,18 @@ except urllib.error.HTTPError as error:
     print(f"Erreur OAuth Blizzard HTTP {error.code}: {details}", file=sys.stderr)
     raise SystemExit(1)
 token = token_data["access_token"]
+
+# Les membres du roster exposent des identifiants de classe/race ;
+# les noms localisés viennent des index statiques Forever.
+static_ns = "static-forever-eu"
+classes_data = get_json(
+    f"https://eu.api.blizzard.com/data/wow/playable-class/index?namespace={static_ns}&locale=fr_FR", token
+)
+races_data = get_json(
+    f"https://eu.api.blizzard.com/data/wow/playable-race/index?namespace={static_ns}&locale=fr_FR", token
+)
+class_names = {entry.get("id"): entry.get("name") for entry in classes_data.get("classes", [])}
+race_names = {entry.get("id"): entry.get("name") for entry in races_data.get("races", [])}
 base_url = ("https://eu.api.blizzard.com/data/wow/guild/too-old-forever"
             "?namespace=profile-forever-eu&locale=fr_FR")
 guild = get_json(base_url, token)
@@ -43,6 +55,8 @@ for item in data.get("members", []):
     character = item.get("character", item)
     cls = character.get("playable_class") or character.get("character_class") or {}
     race = character.get("playable_race") or character.get("race") or {}
+    class_name = cls.get("name") or class_names.get(cls.get("id"))
+    race_name = race.get("name") or race_names.get(race.get("id"))
     rank = item.get("rank")
     name = character.get("name", "Inconnu")
     slug = character.get("slug") or (f"{name}-{character.get('surname')}".lower() if character.get("surname") else None)
@@ -59,8 +73,8 @@ for item in data.get("members", []):
     members.append({
         "name": name,
         "level": character.get("level"),
-        "className": cls.get("name"),
-        "raceName": race.get("name"),
+        "className": class_name,
+        "raceName": race_name,
         "portrait": portrait,
         "rank": rank,
         "rankName": "Maître de guilde" if rank == 0 else (f"Rang {rank}" if rank is not None else None),
