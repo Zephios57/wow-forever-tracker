@@ -88,7 +88,7 @@ for item in data.get("members", []):
         "raceName": race_name,
         "portrait": portrait,
         "rank": rank,
-        "rankName": "Maître de guilde" if rank == 0 else (f"Rang {rank}" if rank is not None else None),
+        "rankName": {0: "Maître de guilde", 1: "Officier", 2: "Raider", 3: "Recrue"}.get(rank, f"Rang {rank}" if rank is not None else None),
     })
 
 members.sort(key=lambda p: (-(p["level"] or 0), p["name"].casefold()))
