@@ -26,9 +26,14 @@ except urllib.error.HTTPError as error:
     print(f"Erreur OAuth Blizzard HTTP {error.code}: {details}", file=sys.stderr)
     raise SystemExit(1)
 token = token_data["access_token"]
-url = ("https://eu.api.blizzard.com/data/wow/guild/too-old-forever/roster"
-       "?namespace=profile-forever-eu&locale=fr_FR")
-data = get_json(url, token)
+base_url = ("https://eu.api.blizzard.com/data/wow/guild/too-old-forever"
+            "?namespace=profile-forever-eu&locale=fr_FR")
+guild = get_json(base_url, token)
+roster_url = guild.get("roster", {}).get("href")
+if not roster_url:
+    print("La fiche de guilde est accessible, mais Blizzard ne fournit pas de lien roster.", file=sys.stderr)
+    raise SystemExit(1)
+data = get_json(roster_url, token)
 members = []
 for item in data.get("members", []):
     character = item.get("character", item)
