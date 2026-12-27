@@ -1,6 +1,47 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": null,
-  "members": []
+  "updatedAt": "2026-12-27T15:21:10.872690+00:00",
+  "members": [
+    {
+      "name": "Christae",
+      "level": 60,
+      "className": null,
+      "raceName": null,
+      "rank": 3,
+      "rankName": "Rang 3"
+    },
+    {
+      "name": "Coccinae",
+      "level": 60,
+      "className": null,
+      "raceName": null,
+      "rank": 3,
+      "rankName": "Rang 3"
+    },
+    {
+      "name": "Shilae",
+      "level": 60,
+      "className": null,
+      "raceName": null,
+      "rank": 3,
+      "rankName": "Rang 3"
+    },
+    {
+      "name": "Zephios",
+      "level": 60,
+      "className": null,
+      "raceName": null,
+      "rank": 0,
+      "rankName": "Maître de guilde"
+    },
+    {
+      "name": "Balkany",
+      "level": 34,
+      "className": null,
+      "raceName": null,
+      "rank": 3,
+      "rankName": "Rang 3"
+    }
+  ]
 }
