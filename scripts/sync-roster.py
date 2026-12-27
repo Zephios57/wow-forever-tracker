@@ -55,7 +55,13 @@ for item in data.get("members", []):
     character = item.get("character", item)
     cls = character.get("playable_class") or character.get("character_class") or {}
     race = character.get("playable_race") or character.get("race") or {}
-    class_name = cls.get("name") or class_names.get(cls.get("id"))
+    class_id = cls.get("id") or character.get("class_id")
+try:
+    class_id = int(class_id) if class_id is not None else None
+except (TypeError, ValueError):
+    class_id = None
+
+class_name = cls.get("name") or class_names.get(class_id)
     race_name = race.get("name") or race_names.get(race.get("id"))
     rank = item.get("rank")
     name = character.get("name", "Inconnu")
