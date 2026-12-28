@@ -1,7 +1,7 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": "2026-12-28T13:07:01.538796+00:00",
+  "updatedAt": "2026-12-28T18:57:05.958617+00:00",
   "members": [
     {
       "name": "Amérator",
@@ -44,6 +44,16 @@
       "rankName": "Raider"
     },
     {
+      "name": "Maghrea",
+      "armorySlug": "maghrea-kycastéboit",
+      "level": 60,
+      "className": "Mage",
+      "raceName": "Éolide de l’Ordre suprême",
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6945/179/6289331-avatar.jpg",
+      "rank": 4,
+      "rankName": "Reroll"
+    },
+    {
       "name": "Malo",
       "armorySlug": "malo-coccyx",
       "level": 60,
@@ -84,6 +94,16 @@
       "rankName": "Raider"
     },
     {
+      "name": "Yuna",
+      "armorySlug": "yuna-lescå",
+      "level": 60,
+      "className": "Guerrier",
+      "raceName": "Elfe de la nuit",
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6947/237/8830445-avatar.jpg",
+      "rank": 4,
+      "rankName": "Reroll"
+    },
+    {
       "name": "Zephios",
       "armorySlug": "zephios-millefeuille",
       "level": 60,
@@ -104,22 +124,22 @@
       "rankName": "Reroll"
     },
     {
+      "name": "Satanfer",
+      "armorySlug": "satanfer-gentleman",
+      "level": 35,
+      "className": "Démoniste",
+      "raceName": "Gnome",
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6937/130/6269058-avatar.jpg",
+      "rank": 4,
+      "rankName": "Reroll"
+    },
+    {
       "name": "Frank",
       "armorySlug": "frank-cåstle",
       "level": 34,
       "className": "Chasseur",
       "raceName": "Humain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6947/70/63486278-avatar.jpg",
-      "rank": 4,
-      "rankName": "Reroll"
-    },
-    {
-      "name": "Satanfer",
-      "armorySlug": "satanfer-gentleman",
-      "level": 34,
-      "className": "Démoniste",
-      "raceName": "Gnome",
-      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6937/130/6269058-avatar.jpg",
       "rank": 4,
       "rankName": "Reroll"
     }
