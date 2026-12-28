@@ -1,7 +1,7 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": "2026-12-28T07:33:51.121787+00:00",
+  "updatedAt": "2026-12-28T13:07:01.538796+00:00",
   "members": [
     {
       "name": "Amérator",
@@ -106,7 +106,7 @@
     {
       "name": "Frank",
       "armorySlug": "frank-cåstle",
-      "level": 32,
+      "level": 34,
       "className": "Chasseur",
       "raceName": "Humain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6947/70/63486278-avatar.jpg",
@@ -116,7 +116,7 @@
     {
       "name": "Satanfer",
       "armorySlug": "satanfer-gentleman",
-      "level": 32,
+      "level": 34,
       "className": "Démoniste",
       "raceName": "Gnome",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6937/130/6269058-avatar.jpg",
