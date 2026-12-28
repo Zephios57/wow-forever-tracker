@@ -59,22 +59,42 @@
 </div><div class="actions"><a class="btn" href="https://discord.gg/wM5rEnVPtk" target="_blank" rel="noopener">Postuler sur Discord</a></div></section>
 <section class="section"><h2 class="section-title">Roster de guilde</h2><div class="stats"><div><strong id="count">—</strong>Membres affichés</div><div><strong id="updated">—</strong>Dernière synchronisation</div></div><div class="toolbar"><input id="search" placeholder="Rechercher un personnage…" aria-label="Rechercher"><select id="classFilter"><option value="">Toutes les classes</option></select></div><div class="tablewrap"><table><thead><tr><th>Personnage</th><th>Niveau</th><th>Classe</th><th>Race</th><th>Rang</th></tr></thead><tbody id="roster"><tr><td colspan="5" class="muted">Chargement du roster…</td></tr></tbody></table></div><p class="muted" id="status"></p></section>
 
-<section class="section" id="progression"><div class="progress-intro"><div><span class="progress-kicker">TOO OLD FOREVER · PVE</span><h2 class="section-title">Progression des raids</h2><p class="muted">Chaque boss tombé nous rapproche du prochain défi.</p></div><span class="live-pill"><i></i> SAISON EN COURS</span></div>
+<section class="section" id="progression"><div class="progress-intro"><div><span class="progress-kicker">TOO OLD FOREVER · PVE</span><h2 class="section-title">Progression des raids</h2><p class="muted">Progression synchronisée automatiquement depuis les données Blizzard.</p></div><span class="live-pill"><i></i> SYNCHRONISATION AUTO</span></div>
 <div class="progress-raids">
 <article class="raid-progress" data-raid="barrow"><div class="raid-banner barrow-banner"><img class="raid-cover" src="https://sogamers.id/uploads/artikel/barrow-deeps-raid-wow-forever.webp?h=675&amp;w=1200" alt="Vue de la caverne du raid Barrow Deeps" loading="lazy"><span class="raid-tag">10 JOUEURS</span><div><h3>Barrow Deeps</h3><p>Les profondeurs vous attendent</p></div><div class="raid-emblem">⌖</div></div><div class="raid-content"><div class="raid-summary"><div><span class="summary-label">BOSS VAINCUS</span><strong id="barrow-score">0 <small>/ 8</small></strong></div><span class="progress-percent" id="barrow-percent">0%</span></div><div class="progress-track"><span id="barrow-bar" style="width:0%"></span></div><div class="boss-grid" id="barrow-bosses"></div><div class="optional-boss"><span>✦ Boss secret</span><strong>Umbrinoth</strong><span class="boss-state">À découvrir</span></div></div></article>
 <article class="raid-progress" data-raid="hyjal"><div class="raid-banner hyjal-banner"><img class="raid-cover" src="https://wowclassicforever.info/images/zones/hyjal.webp" alt="Paysage du Sommet d’Hyjal dans WoW Forever" loading="lazy"><span class="raid-tag">20 JOUEURS</span><div><h3>Sommet d'Hyjal</h3><p>Le destin de Nordrassil se joue ici</p></div><div class="raid-emblem">✧</div></div><div class="raid-content"><div class="raid-summary"><div><span class="summary-label">BOSS VAINCUS</span><strong id="hyjal-score">0 <small>/ 13</small></strong></div><span class="progress-percent" id="hyjal-percent">0%</span></div><div class="progress-track"><span id="hyjal-bar" style="width:0%"></span></div><div class="boss-grid" id="hyjal-bosses"></div></div></article>
 </div><p class="muted progress-note">Retrouvez les annonces et comptes rendus de raid sur notre Discord.</p></section></main><footer class="footer wrap">Too Old Forever · Alliance · WoW Forever<br><a href="https://discord.gg/wM5rEnVPtk">Discord de la guilde</a></footer>
 <script>
-(()=>{
+(async()=>{
 const raids={
-barrow:{bosses:["Chillhowl","Elder Tangleclaw","Khalith the Dreadspinner","Well of Sorrow","Amethrax","Del’lynar Songwood","Ravus and Darlissa","Sonya Darkhallow"],optional:"Umbrinoth"},
+barrow:{bosses:["Chillhowl","Elder Tangleclaw","Khalith the Dreadspinner","Well of Sorrow","Amethrax","Del’lynar Songwood","Ravus and Darlissa","Sonya Darkhallow"]},
 hyjal:{bosses:["Bandalar","Ancient of Decay","Time-Lost Battalion","Sylvestris Dusksong","Old Gloomlurker","Gharalis the Abyssal","Kathris the Haunted","Anara Chillwind","Elder Minderel","Tracker Stillwind","Council of Thorns","Nythus the Dreambound","The Wild King"]}
 };
+const norm=s=>String(s||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
+const fmt=n=>Number(n||0).toLocaleString("fr-FR");
 Object.entries(raids).forEach(([id,raid])=>{
 const list=document.getElementById(id+"-bosses");
-if(!list)return;
-list.innerHTML=raid.bosses.map((name,i)=>'<div class="boss-item">'+(i+1)+'. '+name+'</div>').join("");
+if(list)list.innerHTML=raid.bosses.map((name,i)=>'<div class="boss-item" data-boss="'+norm(name)+'">'+(i+1)+'. '+name+'</div>').join("");
 });
+try{
+const response=await fetch("./progression.json?"+Date.now());
+if(!response.ok)throw Error("Progression pas encore synchronisée");
+const data=await response.json();
+Object.entries(raids).forEach(([id,raid])=>{
+const defeated=new Set((data.raids?.[id]?.defeated||[]).map(norm));
+document.querySelectorAll("#"+id+"-bosses .boss-item").forEach(el=>{
+if(defeated.has(el.dataset.boss)){el.classList.add("defeated");el.insertAdjacentHTML("beforeend",'<span aria-label="Tué" style="margin-left:auto;color:#8de4b1;font-weight:900">✓</span>');}
+});
+const count=raid.bosses.filter(n=>defeated.has(norm(n))).length,total=raid.bosses.length,pct=Math.round(count/total*100);
+document.getElementById(id+"-score").innerHTML=fmt(count)+' <small>/ '+total+'</small>';
+document.getElementById(id+"-percent").textContent=pct+"%";
+document.getElementById(id+"-bar").style.width=pct+"%";
+});
+const stamp=data.updatedAt?new Date(data.updatedAt).toLocaleString("fr-FR"):"date inconnue";
+document.querySelector("#progression .progress-note").textContent="Synchronisation Blizzard : "+stamp+". Basée sur les personnages du roster ; les données sont actualisées après déconnexion. Umbrinoth (boss secret) n’est pas encore suivi automatiquement.";
+}catch(error){
+document.querySelector("#progression .progress-note").textContent="Synchronisation Blizzard en attente de sa première exécution. Les compteurs seront renseignés automatiquement après le premier passage du serveur.";
+}
 })();
 </script>
 <script>
