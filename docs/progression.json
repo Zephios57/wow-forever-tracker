@@ -1,0 +1,20 @@
+{
+  "guild": "Too Old Forever",
+  "updatedAt": "2026-12-28T05:14:24.748318+00:00",
+  "source": "Blizzard character raid encounters",
+  "scope": "guild-roster",
+  "checkedCharacters": 12,
+  "unavailableCharacters": 0,
+  "raids": {
+    "barrow": {
+      "defeated": [],
+      "total": 8,
+      "killed": 0
+    },
+    "hyjal": {
+      "defeated": [],
+      "total": 13,
+      "killed": 0
+    }
+  }
+}
