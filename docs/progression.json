@@ -1,27 +1,15 @@
 {
   "guild": "Too Old Forever",
-  "updatedAt": "2026-12-28T05:17:04.797Z",
-  "source": "Guild-confirmed progression",
+  "updatedAt": "2026-12-28T07:34:00.457516+00:00",
+  "source": "Blizzard character raid encounters",
   "scope": "guild-roster",
   "checkedCharacters": 12,
   "unavailableCharacters": 0,
   "raids": {
     "barrow": {
-      "defeated": [
-        "Chillhowl",
-        "Elder Tangleclaw",
-        "Khalith the Dreadspinner",
-        "Well of Sorrow",
-        "Amethrax",
-        "Del’lynar Songwood",
-        "Ravus and Darlissa"
-      ],
+      "defeated": [],
       "total": 8,
-      "killed": 7,
-      "secret": {
-        "name": "Umbrinoth",
-        "defeated": false
-      }
+      "killed": 0
     },
     "hyjal": {
       "defeated": [],
