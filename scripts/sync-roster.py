@@ -68,6 +68,15 @@ for item in data.get("members", []):
     rank = item.get("rank")
     name = character.get("name", "Inconnu")
     slug = character.get("slug") or (f"{name}-{character.get('surname')}".lower() if character.get("surname") else None)
+    surname = character.get("surname")
+    if surname:
+        display_name = f"{name} {surname}"
+    elif slug:
+        # L'identifiant Blizzard contient le nom complet du personnage.
+        parts = slug.split("-")
+        display_name = name if len(parts) == 1 else name + " " + " ".join(part[:1].upper() + part[1:] for part in parts[1:])
+    else:
+        display_name = name
     portrait = None
 
     if slug:
@@ -82,6 +91,7 @@ for item in data.get("members", []):
 
     members.append({
         "name": name,
+        "displayName": display_name,
         "armorySlug": slug,
         "level": character.get("level"),
         "className": class_name,
