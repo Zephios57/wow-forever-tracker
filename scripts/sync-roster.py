@@ -45,7 +45,22 @@ race_names = {entry.get("id"): entry.get("name") for entry in races_data.get("ra
 base_url = ("https://eu.api.blizzard.com/data/wow/guild/too-old-forever"
             "?namespace=profile-forever-eu&locale=fr_FR")
 guild = get_json(base_url, token)
-guild_realm_slug = (guild.get("realm") or {}).get("slug")
+guild_realm = guild.get("realm") or {}
+guild_realm_slug = guild_realm.get("slug")
+# Sur certains royaumes Forever, la fiche de guilde renvoie seulement
+# l'identifiant du royaume et son lien API, sans fournir directement le slug.
+realm_href = (guild_realm.get("key") or {}).get("href")
+if realm_href and not guild_realm_slug:
+    realm_data = get_json(realm_href, token, optional=True)
+    if realm_data:
+        guild_realm_slug = realm_data.get("slug")
+if not guild_realm_slug and guild_realm.get("id"):
+    realm_data = get_json(
+        f"https://eu.api.blizzard.com/data/wow/realm/{guild_realm['id']}?namespace=dynamic-forever-eu&locale=fr_FR",
+        token, optional=True
+    )
+    if realm_data:
+        guild_realm_slug = realm_data.get("slug")
 roster_url = guild.get("roster", {}).get("href")
 if not roster_url:
     print("La fiche de guilde est accessible, mais Blizzard ne fournit pas de lien roster.", file=sys.stderr)
@@ -116,7 +131,14 @@ for item in data.get("members", []):
     equipment = []
     # Le roster de guilde peut ne pas inclure realm/slug directement.
     # Le lien key.href contient normalement /character/{realm}/{character}.
-    realm_slug = (character.get("realm") or {}).get("slug") or guild_realm_slug
+    character_realm = character.get("realm") or {}
+    realm_slug = character_realm.get("slug") or guild_realm_slug
+    # Certains objets character exposent le royaume via key.href plutôt que slug.
+    character_realm_href = (character_realm.get("key") or {}).get("href")
+    if character_realm_href and not realm_slug:
+        realm_data = get_json(character_realm_href, token, optional=True)
+        if realm_data:
+            realm_slug = realm_data.get("slug")
     character_slug = character.get("slug")
     if character_href:
         path_parts = [part for part in urllib.parse.urlparse(character_href).path.split("/") if part]
