@@ -106,6 +106,32 @@ for item in data.get("members", []):
             if portrait and not portrait.startswith("http"):
                 portrait = "https://" + portrait
 
+    equipment = []
+    realm_slug = (character.get("realm") or {}).get("slug")
+    character_slug = character.get("slug")
+    if realm_slug and character_slug:
+        equipment_url = (f"https://eu.api.blizzard.com/profile/wow/character/{urllib.parse.quote(realm_slug)}/{urllib.parse.quote(character_slug)}/equipment"
+                         "?namespace=profile-forever-eu&locale=fr_FR")
+        equipment_data = get_json(equipment_url, token, optional=True)
+        if equipment_data:
+            for equipped in equipment_data.get("equipped_items", []):
+                item = equipped.get("item", {})
+                slot = equipped.get("slot", {}).get("name") or equipped.get("slot", {}).get("type") or "Équipement"
+                media_href = (item.get("media") or {}).get("key", {}).get("href")
+                icon = None
+                if media_href:
+                    media_data = get_json(media_href, token, optional=True)
+                    if media_data:
+                        icon = next((asset.get("value") for asset in media_data.get("assets", [])
+                                     if asset.get("key") == "icon"), None)
+                equipment.append({
+                    "slot": slot,
+                    "name": item.get("name") or equipped.get("name") or "Objet inconnu",
+                    "level": equipped.get("level", {}).get("value") or equipped.get("level"),
+                    "quality": (item.get("quality") or {}).get("name"),
+                    "icon": icon,
+                })
+
     members.append({
         "name": name,
         "displayName": display_name,
@@ -115,6 +141,7 @@ for item in data.get("members", []):
         "raceName": race_name,
         "portrait": portrait,
         "professions": professions,
+        "equipment": equipment,
         "rank": rank,
         "rankName": {0: "Maître de guilde", 1: "Officier", 2: "Raider", 3: "Recrue", 4: "Reroll"}.get(rank, f"Rang {rank}" if rank is not None else None),
     })
