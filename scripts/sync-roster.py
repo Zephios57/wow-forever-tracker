@@ -107,8 +107,19 @@ for item in data.get("members", []):
                 portrait = "https://" + portrait
 
     equipment = []
+    # Le roster de guilde peut ne pas inclure realm/slug directement.
+    # Le lien key.href contient normalement /character/{realm}/{character}.
     realm_slug = (character.get("realm") or {}).get("slug")
     character_slug = character.get("slug")
+    if character_href:
+        path_parts = [part for part in urllib.parse.urlparse(character_href).path.split("/") if part]
+        try:
+            character_index = path_parts.index("character")
+            if len(path_parts) > character_index + 2:
+                realm_slug = realm_slug or path_parts[character_index + 1]
+                character_slug = character_slug or path_parts[character_index + 2]
+        except ValueError:
+            pass
     if realm_slug and character_slug:
         equipment_url = (f"https://eu.api.blizzard.com/profile/wow/character/{urllib.parse.quote(realm_slug)}/{urllib.parse.quote(character_slug)}/equipment"
                          "?namespace=profile-forever-eu&locale=fr_FR")
