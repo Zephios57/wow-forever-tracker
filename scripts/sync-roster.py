@@ -126,6 +126,9 @@ for item in data.get("members", []):
                 character_slug = character_slug or path_parts[character_index + 2]
         except ValueError:
             pass
+    # Certains membres du roster n'exposent pas character.slug directement ;
+    # le slug de fiche construit plus haut sert alors de solution de repli.
+    character_slug = character_slug or slug
     if realm_slug and character_slug:
         equipment_url = (f"https://eu.api.blizzard.com/profile/wow/character/{urllib.parse.quote(realm_slug)}/{urllib.parse.quote(character_slug)}/equipment"
                          "?namespace=profile-forever-eu&locale=fr_FR")
