@@ -54,6 +54,42 @@
 .site-nav a.nav-roster{background:#e5bd69;color:#15213a;border-color:#e5bd69}
 .site-nav a.nav-roster:hover{background:#f0d18a;color:#15213a}
 @media(max-width:520px){.site-nav .nav-inner{gap:4px}.site-nav a{padding:7px 10px;font-size:12px}}
+
+/* Roster cards redesign */
+#roster-section{padding:30px 0 42px}
+#roster-section>.section-title{font-size:clamp(28px,4vw,40px);margin-bottom:18px}
+#roster-section .stats{display:flex;gap:12px;margin:0 0 20px}
+#roster-section .stats>div{flex:1;min-width:150px;padding:15px 18px;border:1px solid #34496b;border-radius:13px;background:linear-gradient(145deg,#192b49,#101a30)}
+#roster-section .stats strong{font-size:27px;color:var(--gold);line-height:1.2}
+#roster-section .toolbar{padding:13px;border:1px solid #2b4063;border-radius:13px;background:#101b31;display:flex;gap:10px}
+#roster-section .toolbar input{flex:1;min-width:190px}
+#roster-section .toolbar input,#roster-section .toolbar select{min-height:44px;padding:10px 14px;border-radius:9px;background:#0b1427;border-color:#3b5278}
+#roster-section .tablewrap{overflow:visible;border:0;border-radius:0}
+#roster-section table{display:block;width:100%;min-width:0;border-collapse:separate}
+#roster-section thead{display:none}
+#roster-section tbody{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px}
+#roster-section tbody tr{display:grid;grid-template-columns:1fr 1fr;gap:0 10px;align-content:start;padding:15px 16px;border:1px solid #30466b;border-radius:15px;background:linear-gradient(145deg,rgba(25,43,72,.97),rgba(12,22,40,.98));box-shadow:0 9px 24px #0003;transition:transform .18s,border-color .18s,box-shadow .18s}
+#roster-section tbody tr:hover{transform:translateY(-3px);border-color:#a7864c;box-shadow:0 14px 28px #0005}
+#roster-section tbody td{min-width:0;padding:9px 2px;border:0;color:#e6ebf4;font-size:13px}
+#roster-section tbody td:first-child{grid-column:1/-1;padding:2px 0 12px;border-bottom:1px solid #ffffff16;margin-bottom:7px}
+#roster-section tbody td:nth-child(5){grid-column:1/-1;border-top:1px solid #ffffff12;margin-top:5px;padding-top:10px}
+#roster-section tbody td:nth-child(6){grid-column:1/-1;padding-top:8px}
+#roster-section tbody td:nth-child(2):before{content:"NIVEAU";display:block;color:#8fa4c3;font-size:9px;font-weight:900;letter-spacing:.13em;margin-bottom:4px}
+#roster-section tbody td:nth-child(3):before{content:"CLASSE";display:block;color:#8fa4c3;font-size:9px;font-weight:900;letter-spacing:.13em;margin-bottom:4px}
+#roster-section tbody td:nth-child(4):before{content:"RACE";display:block;color:#8fa4c3;font-size:9px;font-weight:900;letter-spacing:.13em;margin-bottom:4px}
+#roster-section tbody td:nth-child(5):before{content:"MÉTIERS";display:block;color:#8fa4c3;font-size:9px;font-weight:900;letter-spacing:.13em;margin-bottom:5px}
+#roster-section tbody td:nth-child(6):before{content:"RANG";display:block;color:#8fa4c3;font-size:9px;font-weight:900;letter-spacing:.13em;margin-bottom:4px}
+#roster-section .player{gap:13px;min-width:0}
+#roster-section .avatar,#roster-section .avatar-placeholder{width:58px;height:58px;border-radius:12px;border:1px solid #b78e48;box-shadow:0 4px 12px #0005}
+#roster-section .player-name-link{font-size:17px;line-height:1.25;overflow-wrap:anywhere}
+#roster-section .level{font-size:12px;padding:4px 10px}
+#roster-section .class-name{font-size:14px}
+#roster-section .rank-badge{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:99px;background:#263a58;border:1px solid #53698e;color:#e5d4ac;font-size:11px;font-weight:800}
+#roster-section .profession-badge{display:inline-block;margin:2px 4px 2px 0;padding:4px 8px;border-radius:6px;border:1px solid #80673e;background:#e5bd6910;color:#f0d18a;font-size:11px;font-weight:700}
+#roster-section .empty-roster{grid-column:1/-1;text-align:center;padding:30px!important;border:1px dashed #405477!important;border-radius:12px}
+#roster-section #status{font-size:12px;margin:14px 3px 0}
+@media(max-width:520px){#roster-section .stats{gap:8px}#roster-section .stats>div{padding:12px}#roster-section .toolbar{padding:10px}#roster-section .toolbar input{min-width:100%;width:100%}#roster-section tbody{grid-template-columns:1fr}#roster-section tbody tr{padding:13px}}
+
 </style></head><body>
 <header class="hero wrap" style="padding-bottom:30px"><div class="crest">⚔</div><div class="eyebrow">Alliance · Europe · PvE</div><h1>NOTRE ROSTER</h1><p>Retrouvez les personnages de Too Old Forever, leurs classes, niveaux et rangs dans la guilde.</p></header>
 <nav class="site-nav" aria-label="Navigation principale"><div class="nav-inner"><a href="index.html#accueil">Accueil</a><a href="index.html#recrutement">Recrutement</a><a class="nav-roster" href="roster.html">Roster</a><a href="index.html#progression">Progression</a><a href="https://discord.gg/wM5rEnVPtk" target="_blank" rel="noopener">Discord ↗</a></div></nav>
