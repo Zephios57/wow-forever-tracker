@@ -38,7 +38,20 @@ req=urllib.request.Request("https://oauth.battle.net/token",data=urllib.parse.ur
 with urllib.request.urlopen(req,timeout=30) as r:token=json.load(r)["access_token"]
 guild=get(f"{BASE}/data/wow/guild/too-old-forever?namespace={NS}&locale={LOCALE}",token)
 roster=get(guild["roster"]["href"],token)
+# Conserver la progression déjà publiée : une réponse Blizzard vide/incomplète
+# ne doit jamais remettre les boss à zéro lors d'une simple synchro du roster.
 state={r:{norm(n):False for n in names} for r,names in RAIDS.items()}
+progression_path=pathlib.Path("docs/progression.json")
+if progression_path.exists():
+ try:
+  previous=json.loads(progression_path.read_text(encoding="utf-8"))
+  for raid,names in RAIDS.items():
+   saved=previous.get("raids",{}).get(raid,{})
+   for boss in saved.get("defeated",[]):
+    key=norm(boss)
+    if key in state[raid]:state[raid][key]=True
+ except (OSError,ValueError,TypeError) as e:
+  print(f"Ancienne progression illisible, synchronisation sans reprise : {e}",file=sys.stderr)
 checked=unavailable=0
 for item in roster.get("members",[]):
  c=item.get("character",item); slug=c.get("slug")
