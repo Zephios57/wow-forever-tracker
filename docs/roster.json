@@ -1,7 +1,7 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": "2026-12-29T09:14:31.145037+00:00",
+  "updatedAt": "2026-12-29T11:08:10.277047+00:00",
   "members": [
     {
       "name": "Amérator",
@@ -12,8 +12,8 @@
       "raceName": "Nain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6939/174/6365102-avatar.jpg",
       "professions": [
-        "Leatherworking",
-        "Skinning"
+        "Leatherworking (300/300)",
+        "Skinning (300/300)"
       ],
       "equipment": [],
       "rank": 2,
@@ -28,8 +28,8 @@
       "raceName": "Humain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/251/1358331-avatar.jpg",
       "professions": [
-        "Mining",
-        "Blacksmithing"
+        "Mining (300/300)",
+        "Blacksmithing (300/300)"
       ],
       "equipment": [],
       "rank": 2,
@@ -44,8 +44,8 @@
       "raceName": "Humain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6939/35/2607907-avatar.jpg",
       "professions": [
-        "Mining",
-        "Blacksmithing"
+        "Mining (300/300)",
+        "Blacksmithing (300/300)"
       ],
       "equipment": [],
       "rank": 2,
@@ -60,8 +60,8 @@
       "raceName": "Humain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6939/217/6268889-avatar.jpg",
       "professions": [
-        "Mining",
-        "Blacksmithing"
+        "Mining (300/300)",
+        "Blacksmithing (300/300)"
       ],
       "equipment": [],
       "rank": 2,
@@ -76,8 +76,8 @@
       "raceName": "Éolide de l’Ordre suprême",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6945/179/6289331-avatar.jpg",
       "professions": [
-        "Tailoring",
-        "Herbalism"
+        "Tailoring (273/300)",
+        "Herbalism (300/300)"
       ],
       "equipment": [],
       "rank": 4,
@@ -92,8 +92,8 @@
       "raceName": "Éolide de l’Ordre suprême",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/230/4127206-avatar.jpg",
       "professions": [
-        "Alchemy",
-        "Herbalism"
+        "Alchemy (300/300)",
+        "Herbalism (300/300)"
       ],
       "equipment": [],
       "rank": 2,
@@ -108,8 +108,8 @@
       "raceName": "Nain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/104/1329768-avatar.jpg",
       "professions": [
-        "Enchanting",
-        "Mining"
+        "Enchanting (300/300)",
+        "Mining (300/300)"
       ],
       "equipment": [],
       "rank": 2,
@@ -124,8 +124,8 @@
       "raceName": "Nain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6945/212/8456404-avatar.jpg",
       "professions": [
-        "Leatherworking",
-        "Skinning"
+        "Leatherworking (275/300)",
+        "Skinning (300/300)"
       ],
       "equipment": [],
       "rank": 2,
@@ -140,8 +140,8 @@
       "raceName": "Elfe de la nuit",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/251/9541371-avatar.jpg",
       "professions": [
-        "Leatherworking",
-        "Skinning"
+        "Leatherworking (300/300)",
+        "Skinning (300/300)"
       ],
       "equipment": [],
       "rank": 2,
@@ -156,8 +156,8 @@
       "raceName": "Elfe de la nuit",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6947/237/8830445-avatar.jpg",
       "professions": [
-        "Mining",
-        "Blacksmithing"
+        "Mining (300/300)",
+        "Blacksmithing (275/300)"
       ],
       "equipment": [],
       "rank": 4,
@@ -172,8 +172,8 @@
       "raceName": "Elfe de la nuit",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/10/10167818-avatar.jpg",
       "professions": [
-        "Leatherworking",
-        "Skinning"
+        "Leatherworking (300/300)",
+        "Skinning (300/300)"
       ],
       "equipment": [],
       "rank": 0,
@@ -188,8 +188,8 @@
       "raceName": "Gnome",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6939/144/2608528-avatar.jpg",
       "professions": [
-        "Alchemy",
-        "Herbalism"
+        "Alchemy (300/300)",
+        "Herbalism (138/225)"
       ],
       "equipment": [],
       "rank": 4,
@@ -204,8 +204,8 @@
       "raceName": "Gnome",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6937/130/6269058-avatar.jpg",
       "professions": [
-        "Alchemy",
-        "Herbalism"
+        "Alchemy (225/300)",
+        "Herbalism (231/300)"
       ],
       "equipment": [],
       "rank": 4,
@@ -220,8 +220,8 @@
       "raceName": "Humain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6947/70/63486278-avatar.jpg",
       "professions": [
-        "Enchanting",
-        "Herbalism"
+        "Enchanting (155/225)",
+        "Herbalism (170/225)"
       ],
       "equipment": [],
       "rank": 4,
