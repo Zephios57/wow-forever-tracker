@@ -45,6 +45,7 @@ race_names = {entry.get("id"): entry.get("name") for entry in races_data.get("ra
 base_url = ("https://eu.api.blizzard.com/data/wow/guild/too-old-forever"
             "?namespace=profile-forever-eu&locale=fr_FR")
 guild = get_json(base_url, token)
+guild_realm_slug = (guild.get("realm") or {}).get("slug")
 roster_url = guild.get("roster", {}).get("href")
 if not roster_url:
     print("La fiche de guilde est accessible, mais Blizzard ne fournit pas de lien roster.", file=sys.stderr)
@@ -115,7 +116,7 @@ for item in data.get("members", []):
     equipment = []
     # Le roster de guilde peut ne pas inclure realm/slug directement.
     # Le lien key.href contient normalement /character/{realm}/{character}.
-    realm_slug = (character.get("realm") or {}).get("slug")
+    realm_slug = (character.get("realm") or {}).get("slug") or guild_realm_slug
     character_slug = character.get("slug")
     if character_href:
         path_parts = [part for part in urllib.parse.urlparse(character_href).path.split("/") if part]
@@ -172,4 +173,4 @@ output = {"guild": "Too Old Forever", "region": "eu",
           "updatedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(),
           "members": members}
 pathlib.Path("docs/roster.json").write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-print(f"Roster synchronisé : {len(members)} personnages.")
+print(f"Roster synchronisé : {len(members)} personnages, {sum(len(p.get('equipment', [])) for p in members)} pièces d’équipement, royaume={guild_realm_slug or 'introuvable'}.")
