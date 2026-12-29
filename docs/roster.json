@@ -1,7 +1,7 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": "2026-12-29T11:08:10.277047+00:00",
+  "updatedAt": "2026-12-29T13:24:16.128184+00:00",
   "members": [
     {
       "name": "Amérator",
@@ -80,8 +80,8 @@
         "Herbalism (300/300)"
       ],
       "equipment": [],
-      "rank": 4,
-      "rankName": "Reroll"
+      "rank": 2,
+      "rankName": "Raider"
     },
     {
       "name": "Malo",
@@ -157,11 +157,11 @@
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6947/237/8830445-avatar.jpg",
       "professions": [
         "Mining (300/300)",
-        "Blacksmithing (275/300)"
+        "Blacksmithing (281/300)"
       ],
       "equipment": [],
-      "rank": 4,
-      "rankName": "Reroll"
+      "rank": 2,
+      "rankName": "Raider"
     },
     {
       "name": "Zephios",
@@ -222,6 +222,22 @@
       "professions": [
         "Enchanting (155/225)",
         "Herbalism (170/225)"
+      ],
+      "equipment": [],
+      "rank": 4,
+      "rankName": "Reroll"
+    },
+    {
+      "name": "Mini",
+      "displayName": "Mini Bimbim",
+      "armorySlug": "mini-bimbim",
+      "level": 22,
+      "className": "Chasseur",
+      "raceName": "Éolide de l’Ordre suprême",
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/98/87046242-avatar.jpg",
+      "professions": [
+        "Alchemy (150/150)",
+        "Herbalism (88/150)"
       ],
       "equipment": [],
       "rank": 4,

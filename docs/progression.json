@@ -1,9 +1,9 @@
 {
   "guild": "Too Old Forever",
-  "updatedAt": "2026-12-29T11:08:20.878091+00:00",
+  "updatedAt": "2026-12-29T13:24:25.134237+00:00",
   "source": "Blizzard character raid encounters",
   "scope": "guild-roster",
-  "checkedCharacters": 14,
+  "checkedCharacters": 15,
   "unavailableCharacters": 0,
   "raids": {
     "barrow": {
