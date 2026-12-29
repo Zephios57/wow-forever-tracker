@@ -86,11 +86,17 @@ for item in data.get("members", []):
             for profession in profession_data.get("primaries", []):
                 prof = profession.get("profession", {})
                 prof_name = prof.get("name")
-                skill = profession.get("skill_points")
-                maximum = profession.get("max_skill_points")
+                # Blizzard expose généralement les points par palier dans tiers[],
+                # et non directement sur l'objet profession.
+                tiers = profession.get("tiers") or []
+                skill = sum(int(t.get("skill_points") or 0) for t in tiers)
+                maximum = sum(int(t.get("max_skill_points") or 0) for t in tiers)
+                if not tiers:
+                    skill = profession.get("skill_points")
+                    maximum = profession.get("max_skill_points")
                 if prof_name:
                     label = prof_name
-                    if skill is not None and maximum is not None:
+                    if skill is not None and maximum is not None and int(maximum) > 0:
                         label += f" ({skill}/{maximum})"
                     professions.append(label)
 
