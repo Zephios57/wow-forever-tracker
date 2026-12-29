@@ -142,6 +142,7 @@ for item in data.get("members", []):
                         icon = next((asset.get("value") for asset in media_data.get("assets", [])
                                      if asset.get("key") == "icon"), None)
                 equipment.append({
+                    "id": item.get("id"),
                     "slot": slot,
                     "name": item.get("name") or equipped.get("name") or "Objet inconnu",
                     "level": equipped.get("level", {}).get("value") or equipped.get("level"),
