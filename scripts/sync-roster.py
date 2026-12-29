@@ -77,6 +77,23 @@ for item in data.get("members", []):
         display_name = name if len(parts) == 1 else name + " " + " ".join(part[:1].upper() + part[1:] for part in parts[1:])
     else:
         display_name = name
+    professions = []
+    character_href = (character.get("key") or {}).get("href") or character.get("href")
+    if character_href:
+        professions_url = character_href.split("?")[0].rstrip("/") + "/professions?namespace=profile-forever-eu&locale=fr_FR"
+        profession_data = get_json(professions_url, token, optional=True)
+        if profession_data:
+            for profession in profession_data.get("primaries", []):
+                prof = profession.get("profession", {})
+                prof_name = prof.get("name")
+                skill = profession.get("skill_points")
+                maximum = profession.get("max_skill_points")
+                if prof_name:
+                    label = prof_name
+                    if skill is not None and maximum is not None:
+                        label += f" ({skill}/{maximum})"
+                    professions.append(label)
+
     portrait = None
 
     if slug:
@@ -97,6 +114,7 @@ for item in data.get("members", []):
         "className": class_name,
         "raceName": race_name,
         "portrait": portrait,
+        "professions": professions,
         "rank": rank,
         "rankName": {0: "Maître de guilde", 1: "Officier", 2: "Raider", 3: "Recrue", 4: "Reroll"}.get(rank, f"Rang {rank}" if rank is not None else None),
     })
