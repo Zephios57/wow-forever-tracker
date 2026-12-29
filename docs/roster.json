@@ -1,161 +1,231 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": "2026-12-29T01:54:16.576896+00:00",
+  "updatedAt": "2026-12-29T09:14:31.145037+00:00",
   "members": [
     {
       "name": "Amérator",
+      "displayName": "Amérator Stormfury",
       "armorySlug": "amérator-stormfury",
       "level": 60,
       "className": "Chaman",
       "raceName": "Nain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6939/174/6365102-avatar.jpg",
+      "professions": [
+        "Leatherworking",
+        "Skinning"
+      ],
+      "equipment": [],
       "rank": 2,
-      "rankName": "Raider",
-      "displayName": "Amérator Stormfury"
+      "rankName": "Raider"
     },
     {
       "name": "Christae",
+      "displayName": "Christae Forever",
       "armorySlug": "christae-forever",
       "level": 60,
       "className": "Paladin",
       "raceName": "Humain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/251/1358331-avatar.jpg",
+      "professions": [
+        "Mining",
+        "Blacksmithing"
+      ],
+      "equipment": [],
       "rank": 2,
-      "rankName": "Raider",
-      "displayName": "Christae Forever"
+      "rankName": "Raider"
     },
     {
       "name": "Coccinae",
+      "displayName": "Coccinae Vesperan",
       "armorySlug": "coccinae-vesperan",
       "level": 60,
       "className": "Paladin",
       "raceName": "Humain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6939/35/2607907-avatar.jpg",
+      "professions": [
+        "Mining",
+        "Blacksmithing"
+      ],
+      "equipment": [],
       "rank": 2,
-      "rankName": "Raider",
-      "displayName": "Coccinae Vesperan"
+      "rankName": "Raider"
     },
     {
       "name": "Esluet",
+      "displayName": "Esluet Gentleman",
       "armorySlug": "esluet-gentleman",
       "level": 60,
       "className": "Paladin",
       "raceName": "Humain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6939/217/6268889-avatar.jpg",
+      "professions": [
+        "Mining",
+        "Blacksmithing"
+      ],
+      "equipment": [],
       "rank": 2,
-      "rankName": "Raider",
-      "displayName": "Esluet Gentleman"
+      "rankName": "Raider"
     },
     {
       "name": "Maghrea",
+      "displayName": "Maghrea Kycastéboit",
       "armorySlug": "maghrea-kycastéboit",
       "level": 60,
       "className": "Mage",
       "raceName": "Éolide de l’Ordre suprême",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6945/179/6289331-avatar.jpg",
+      "professions": [
+        "Tailoring",
+        "Herbalism"
+      ],
+      "equipment": [],
       "rank": 4,
-      "rankName": "Reroll",
-      "displayName": "Maghrea Kycastéboit"
+      "rankName": "Reroll"
     },
     {
       "name": "Malo",
+      "displayName": "Malo Coccyx",
       "armorySlug": "malo-coccyx",
       "level": 60,
       "className": "Voleur",
       "raceName": "Éolide de l’Ordre suprême",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/230/4127206-avatar.jpg",
+      "professions": [
+        "Alchemy",
+        "Herbalism"
+      ],
+      "equipment": [],
       "rank": 2,
-      "rankName": "Raider",
-      "displayName": "Malo Coccyx"
+      "rankName": "Raider"
     },
     {
       "name": "Minishae",
+      "displayName": "Minishae Forever",
       "armorySlug": "minishae-forever",
       "level": 60,
       "className": "Chaman",
       "raceName": "Nain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/104/1329768-avatar.jpg",
+      "professions": [
+        "Enchanting",
+        "Mining"
+      ],
+      "equipment": [],
       "rank": 2,
-      "rankName": "Raider",
-      "displayName": "Minishae Forever"
+      "rankName": "Raider"
     },
     {
       "name": "Pyoro",
+      "displayName": "Pyoro Stoneward",
       "armorySlug": "pyoro-stoneward",
       "level": 60,
       "className": "Chaman",
       "raceName": "Nain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6945/212/8456404-avatar.jpg",
+      "professions": [
+        "Leatherworking",
+        "Skinning"
+      ],
+      "equipment": [],
       "rank": 2,
-      "rankName": "Raider",
-      "displayName": "Pyoro Stoneward"
+      "rankName": "Raider"
     },
     {
       "name": "Shilae",
+      "displayName": "Shilae Nightstrider",
       "armorySlug": "shilae-nightstrider",
       "level": 60,
       "className": "Chasseur",
       "raceName": "Elfe de la nuit",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/251/9541371-avatar.jpg",
+      "professions": [
+        "Leatherworking",
+        "Skinning"
+      ],
+      "equipment": [],
       "rank": 2,
-      "rankName": "Raider",
-      "displayName": "Shilae Nightstrider"
+      "rankName": "Raider"
     },
     {
       "name": "Yuna",
+      "displayName": "Yuna Lescå",
       "armorySlug": "yuna-lescå",
       "level": 60,
       "className": "Guerrier",
       "raceName": "Elfe de la nuit",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6947/237/8830445-avatar.jpg",
+      "professions": [
+        "Mining",
+        "Blacksmithing"
+      ],
+      "equipment": [],
       "rank": 4,
-      "rankName": "Reroll",
-      "displayName": "Yuna Lescå"
+      "rankName": "Reroll"
     },
     {
       "name": "Zephios",
+      "displayName": "Zephios Millefeuille",
       "armorySlug": "zephios-millefeuille",
       "level": 60,
       "className": "Druide",
       "raceName": "Elfe de la nuit",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/10/10167818-avatar.jpg",
+      "professions": [
+        "Leatherworking",
+        "Skinning"
+      ],
+      "equipment": [],
       "rank": 0,
-      "rankName": "Maître de guilde",
-      "displayName": "Zephios Millefeuille"
+      "rankName": "Maître de guilde"
     },
     {
       "name": "Balkany",
+      "displayName": "Balkany Patrick",
       "armorySlug": "balkany-patrick",
       "level": 35,
       "className": "Voleur",
       "raceName": "Gnome",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6939/144/2608528-avatar.jpg",
+      "professions": [
+        "Alchemy",
+        "Herbalism"
+      ],
+      "equipment": [],
       "rank": 4,
-      "rankName": "Reroll",
-      "displayName": "Balkany Patrick"
+      "rankName": "Reroll"
     },
     {
       "name": "Satanfer",
+      "displayName": "Satanfer Gentleman",
       "armorySlug": "satanfer-gentleman",
       "level": 35,
       "className": "Démoniste",
       "raceName": "Gnome",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6937/130/6269058-avatar.jpg",
+      "professions": [
+        "Alchemy",
+        "Herbalism"
+      ],
+      "equipment": [],
       "rank": 4,
-      "rankName": "Reroll",
-      "displayName": "Satanfer Gentleman"
+      "rankName": "Reroll"
     },
     {
       "name": "Frank",
+      "displayName": "Frank Cåstle",
       "armorySlug": "frank-cåstle",
       "level": 34,
       "className": "Chasseur",
       "raceName": "Humain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6947/70/63486278-avatar.jpg",
+      "professions": [
+        "Enchanting",
+        "Herbalism"
+      ],
+      "equipment": [],
       "rank": 4,
-      "rankName": "Reroll",
-      "displayName": "Frank Cåstle"
+      "rankName": "Reroll"
     }
   ]
 }
