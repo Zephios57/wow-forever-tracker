@@ -11,7 +11,8 @@
       "raceName": "Nain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6939/174/6365102-avatar.jpg",
       "rank": 2,
-      "rankName": "Raider"
+      "rankName": "Raider",
+      "displayName": "Amérator Stormfury"
     },
     {
       "name": "Christae",
@@ -21,7 +22,8 @@
       "raceName": "Humain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/251/1358331-avatar.jpg",
       "rank": 2,
-      "rankName": "Raider"
+      "rankName": "Raider",
+      "displayName": "Christae Forever"
     },
     {
       "name": "Coccinae",
@@ -31,7 +33,8 @@
       "raceName": "Humain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6939/35/2607907-avatar.jpg",
       "rank": 2,
-      "rankName": "Raider"
+      "rankName": "Raider",
+      "displayName": "Coccinae Vesperan"
     },
     {
       "name": "Esluet",
@@ -41,7 +44,8 @@
       "raceName": "Humain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6939/217/6268889-avatar.jpg",
       "rank": 2,
-      "rankName": "Raider"
+      "rankName": "Raider",
+      "displayName": "Esluet Gentleman"
     },
     {
       "name": "Maghrea",
@@ -51,7 +55,8 @@
       "raceName": "Éolide de l’Ordre suprême",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6945/179/6289331-avatar.jpg",
       "rank": 4,
-      "rankName": "Reroll"
+      "rankName": "Reroll",
+      "displayName": "Maghrea Kycastéboit"
     },
     {
       "name": "Malo",
@@ -61,7 +66,8 @@
       "raceName": "Éolide de l’Ordre suprême",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/230/4127206-avatar.jpg",
       "rank": 2,
-      "rankName": "Raider"
+      "rankName": "Raider",
+      "displayName": "Malo Coccyx"
     },
     {
       "name": "Minishae",
@@ -71,7 +77,8 @@
       "raceName": "Nain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/104/1329768-avatar.jpg",
       "rank": 2,
-      "rankName": "Raider"
+      "rankName": "Raider",
+      "displayName": "Minishae Forever"
     },
     {
       "name": "Pyoro",
@@ -81,7 +88,8 @@
       "raceName": "Nain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6945/212/8456404-avatar.jpg",
       "rank": 2,
-      "rankName": "Raider"
+      "rankName": "Raider",
+      "displayName": "Pyoro Stoneward"
     },
     {
       "name": "Shilae",
@@ -91,7 +99,8 @@
       "raceName": "Elfe de la nuit",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/251/9541371-avatar.jpg",
       "rank": 2,
-      "rankName": "Raider"
+      "rankName": "Raider",
+      "displayName": "Shilae Nightstrider"
     },
     {
       "name": "Yuna",
@@ -101,7 +110,8 @@
       "raceName": "Elfe de la nuit",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6947/237/8830445-avatar.jpg",
       "rank": 4,
-      "rankName": "Reroll"
+      "rankName": "Reroll",
+      "displayName": "Yuna Lescå"
     },
     {
       "name": "Zephios",
@@ -111,7 +121,8 @@
       "raceName": "Elfe de la nuit",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/10/10167818-avatar.jpg",
       "rank": 0,
-      "rankName": "Maître de guilde"
+      "rankName": "Maître de guilde",
+      "displayName": "Zephios Millefeuille"
     },
     {
       "name": "Balkany",
@@ -121,7 +132,8 @@
       "raceName": "Gnome",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6939/144/2608528-avatar.jpg",
       "rank": 4,
-      "rankName": "Reroll"
+      "rankName": "Reroll",
+      "displayName": "Balkany Patrick"
     },
     {
       "name": "Satanfer",
@@ -131,7 +143,8 @@
       "raceName": "Gnome",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6937/130/6269058-avatar.jpg",
       "rank": 4,
-      "rankName": "Reroll"
+      "rankName": "Reroll",
+      "displayName": "Satanfer Gentleman"
     },
     {
       "name": "Frank",
@@ -141,7 +154,8 @@
       "raceName": "Humain",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6947/70/63486278-avatar.jpg",
       "rank": 4,
-      "rankName": "Reroll"
+      "rankName": "Reroll",
+      "displayName": "Frank Cåstle"
     }
   ]
 }
