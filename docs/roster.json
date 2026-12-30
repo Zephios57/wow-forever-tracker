@@ -1,7 +1,7 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": "2026-12-30T19:21:04.220564+00:00",
+  "updatedAt": "2026-12-30T21:05:05.669344+00:00",
   "members": [
     {
       "name": "Amérator",
@@ -762,7 +762,7 @@
           "name": "Anneau de puissance mortelle",
           "level": null,
           "quality": null,
-          "icon": null
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133360.jpg"
         },
         {
           "id": 260205,
@@ -1176,25 +1176,25 @@
       ],
       "equipment": [
         {
-          "id": 227013,
+          "id": 227002,
           "slot": "Tête",
-          "name": "Couronne des Cinq tonnerres",
+          "name": "Coiffe des Cinq tonnerres",
           "level": null,
           "quality": null,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133072.jpg"
         },
         {
-          "id": 15411,
+          "id": 22150,
           "slot": "Cou",
-          "name": "Marque de Fordring",
+          "name": "Perles de puissance ogre",
           "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg"
+          "quality": "Rare",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133280.jpg"
         },
         {
-          "id": 227011,
+          "id": 227003,
           "slot": "Epaules",
-          "name": "Mantelet des Cinq tonnerres",
+          "name": "Espauliers des Cinq tonnerres",
           "level": null,
           "quality": null,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135060.jpg"
@@ -1208,51 +1208,51 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135020.jpg"
         },
         {
-          "id": 227016,
+          "id": 227024,
           "slot": "Torse",
-          "name": "Tunique des Cinq tonnerres",
+          "name": "Anneaux des Cinq tonnerres",
           "level": null,
           "quality": null,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132633.jpg"
         },
         {
-          "id": 227010,
+          "id": 227018,
           "slot": "Taille",
-          "name": "Écharpe des Cinq tonnerres",
+          "name": "Ceinturon des Cinq tonnerres",
           "level": null,
           "quality": null,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132505.jpg"
         },
         {
-          "id": 227012,
+          "id": 252606,
           "slot": "Jambes",
-          "name": "Jambières des Cinq tonnerres",
+          "name": "Jambières en écailles de scorpide immaculées",
+          "level": null,
+          "quality": "Epique",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/367075.jpg"
+        },
+        {
+          "id": 278274,
+          "slot": "Pieds",
+          "name": "Souliers monte-sommets",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132564.jpg"
         },
         {
-          "id": 274183,
-          "slot": "Pieds",
-          "name": "Bottes de qualité de chevalier-champion en mailles plates",
-          "level": null,
-          "quality": "Epique",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132587.jpg"
-        },
-        {
-          "id": 274186,
+          "id": 227017,
           "slot": "Poignets",
-          "name": "Brassards de qualité de chevalier-capitaine en mailles plates",
+          "name": "Poignets des Cinq tonnerres",
           "level": null,
-          "quality": "Epique",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132615.jpg"
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132601.jpg"
         },
         {
-          "id": 274184,
+          "id": 227022,
           "slot": "Mains",
-          "name": "Gantelets de qualité de lieutenant-commandant en mailles plates",
+          "name": "Poings des Cinq tonnerres",
           "level": null,
-          "quality": "Epique",
+          "quality": null,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132945.jpg"
         },
         {
@@ -1272,12 +1272,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133377.jpg"
         },
         {
-          "id": 274445,
+          "id": 11815,
           "slot": "1er bijou",
-          "name": "Insigne supérieur de l’Alliance",
+          "name": "Main de justice",
           "level": null,
-          "quality": "Rare",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg"
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg"
         },
         {
           "id": 13965,
@@ -1296,20 +1296,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg"
         },
         {
-          "id": 287034,
+          "id": 19323,
           "slot": "Main droite",
-          "name": "Lame de subjugueur de bosquet",
-          "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg"
-        },
-        {
-          "id": 19312,
-          "slot": "Main gauche",
-          "name": "Lei du Donneur de vie",
+          "name": "La Force irrésistible",
           "level": null,
           "quality": "Epique",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133941.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133050.jpg"
         },
         {
           "id": 272432,
