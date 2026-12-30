@@ -1,5 +1,10 @@
 name: Synchroniser le roster WoW Forever
 on:
+  push:
+    branches: [site-gratuit]
+    paths:
+      - 'scripts/sync-roster.py'
+      - '.github/workflows/roster.yml'
   workflow_dispatch:
   schedule:
     - cron: "17 */2 * * *"
