@@ -1,7 +1,7 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": "2026-12-29T22:53:45.567092+00:00",
+  "updatedAt": "2026-12-30T01:26:59.876873+00:00",
   "members": [
     {
       "name": "Amérator",
@@ -180,6 +180,22 @@
       "rankName": "Maître de guilde"
     },
     {
+      "name": "Satanfer",
+      "displayName": "Satanfer Gentleman",
+      "armorySlug": "satanfer-gentleman",
+      "level": 36,
+      "className": "Démoniste",
+      "raceName": "Gnome",
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6937/130/6269058-avatar.jpg",
+      "professions": [
+        "Alchemy (225/300)",
+        "Herbalism (231/300)"
+      ],
+      "equipment": [],
+      "rank": 4,
+      "rankName": "Reroll"
+    },
+    {
       "name": "Balkany",
       "displayName": "Balkany Patrick",
       "armorySlug": "balkany-patrick",
@@ -190,22 +206,6 @@
       "professions": [
         "Alchemy (300/300)",
         "Herbalism (138/225)"
-      ],
-      "equipment": [],
-      "rank": 4,
-      "rankName": "Reroll"
-    },
-    {
-      "name": "Satanfer",
-      "displayName": "Satanfer Gentleman",
-      "armorySlug": "satanfer-gentleman",
-      "level": 35,
-      "className": "Démoniste",
-      "raceName": "Gnome",
-      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6937/130/6269058-avatar.jpg",
-      "professions": [
-        "Alchemy (225/300)",
-        "Herbalism (231/300)"
       ],
       "equipment": [],
       "rank": 4,
@@ -231,13 +231,13 @@
       "name": "Mini",
       "displayName": "Mini Bimbim",
       "armorySlug": "mini-bimbim",
-      "level": 23,
+      "level": 24,
       "className": "Chasseur",
       "raceName": "Éolide de l’Ordre suprême",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/98/87046242-avatar.jpg",
       "professions": [
         "Alchemy (150/150)",
-        "Herbalism (98/150)"
+        "Herbalism (105/150)"
       ],
       "equipment": [],
       "rank": 4,
