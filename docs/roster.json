@@ -1,7 +1,7 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": "2026-12-30T06:16:36.207523+00:00",
+  "updatedAt": "2026-12-30T06:24:58.089698+00:00",
   "members": [
     {
       "name": "Amérator",
@@ -15,7 +15,160 @@
         "Leatherworking (300/300)",
         "Skinning (300/300)"
       ],
-      "equipment": [],
+      "equipment": [
+        {
+          "id": 227002,
+          "slot": "Tête",
+          "name": "Coiffe des Cinq tonnerres",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 18289,
+          "slot": "Cou",
+          "name": "Collier d’épines barbelées",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 227003,
+          "slot": "Epaules",
+          "name": "Espauliers des Cinq tonnerres",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 859,
+          "slot": "Chemise",
+          "name": "Chemise élégante",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 280057,
+          "slot": "Torse",
+          "name": "Robe de sombres invocations",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 227008,
+          "slot": "Taille",
+          "name": "Corde des Cinq tonnerres",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 252486,
+          "slot": "Jambes",
+          "name": "Jambières en plumacier",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 227007,
+          "slot": "Pieds",
+          "name": "Mules des Cinq tonnerres",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 227001,
+          "slot": "Poignets",
+          "name": "Manchettes des Cinq tonnerres",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 227006,
+          "slot": "Mains",
+          "name": "Gantelets des Cinq tonnerres",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 22339,
+          "slot": "1er anneau",
+          "name": "Anneau runique de sorcellerie",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272406,
+          "slot": "2e anneau",
+          "name": "Anneau de canaliste",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 18471,
+          "slot": "1er bijou",
+          "name": "Sceau royal d'Eldre'Thalas",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272438,
+          "slot": "2e bijou",
+          "name": "Analyseur de faiblesse",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272411,
+          "slot": "Dos",
+          "name": "Cape en tisse-arcane",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 18048,
+          "slot": "Main droite",
+          "name": "Marteau du maître-forgeron",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 18316,
+          "slot": "Main gauche",
+          "name": "Colifichet en obsidienne",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 23199,
+          "slot": "À distance",
+          "name": "Totem de l'orage",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 275042,
+          "slot": "Tabard",
+          "name": "Tabard du donjon de Fort-Lointain",
+          "level": null,
+          "quality": null,
+          "icon": null
+        }
+      ],
       "rank": 2,
       "rankName": "Raider"
     },
@@ -31,7 +184,152 @@
         "Mining (300/300)",
         "Blacksmithing (300/300)"
       ],
-      "equipment": [],
+      "equipment": [
+        {
+          "id": 272783,
+          "slot": "Tête",
+          "name": "Ventaille de qualité de grand maréchal de chevalerie",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 22403,
+          "slot": "Cou",
+          "name": "Collier de coquillages nacrés",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272785,
+          "slot": "Epaules",
+          "name": "Espauliers de qualité de maréchal de chevalerie",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 45,
+          "slot": "Chemise",
+          "name": "Chemise d'écuyer",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272782,
+          "slot": "Torse",
+          "name": "Pansière de qualité de grand maréchal de chevalerie",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272779,
+          "slot": "Taille",
+          "name": "Ceinture de qualité de chevalier-capitaine de chevalerie",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272784,
+          "slot": "Jambes",
+          "name": "Cuissards de qualité de maréchal de chevalerie",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272781,
+          "slot": "Pieds",
+          "name": "Bottes de qualité de chevalier-champion de chevalerie",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272778,
+          "slot": "Poignets",
+          "name": "Garde-bras de qualité de chevalier-capitaine de chevalerie",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272780,
+          "slot": "Mains",
+          "name": "Gants de qualité de lieutenant-commandant de chevalerie",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 275972,
+          "slot": "1er anneau",
+          "name": "Chevalière de férocité de traque",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 19325,
+          "slot": "2e anneau",
+          "name": "Anneau de Don Julio",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 13965,
+          "slot": "1er bijou",
+          "name": "Plaque de Blackhand",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 22321,
+          "slot": "2e bijou",
+          "name": "Coeur de Wyrmthalak",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272414,
+          "slot": "Dos",
+          "name": "Fourrure du hurleur",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 278661,
+          "slot": "Main droite",
+          "name": "Malexcalibur",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272435,
+          "slot": "À distance",
+          "name": "Libram de législation",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 23192,
+          "slot": "Tabard",
+          "name": "Tabard de la Croisade écarlate",
+          "level": null,
+          "quality": null,
+          "icon": null
+        }
+      ],
       "rank": 2,
       "rankName": "Raider"
     },
@@ -47,7 +345,152 @@
         "Mining (300/300)",
         "Blacksmithing (300/300)"
       ],
-      "equipment": [],
+      "equipment": [
+        {
+          "id": 12640,
+          "slot": "Tête",
+          "name": "Heaume Coeur-de-lion",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 278933,
+          "slot": "Cou",
+          "name": "Pendentif du contre-courant",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226969,
+          "slot": "Epaules",
+          "name": "Spallières d’Âmeforge",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 2575,
+          "slot": "Chemise",
+          "name": "Chemise rouge en lin",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226973,
+          "slot": "Torse",
+          "name": "Cuirasse d’Âmeforge",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226971,
+          "slot": "Taille",
+          "name": "Ceinture d’Âmeforge",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 252606,
+          "slot": "Jambes",
+          "name": "Jambières en écailles de scorpide immaculées",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226974,
+          "slot": "Pieds",
+          "name": "Bottes de guerre d’Âmeforge",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226970,
+          "slot": "Poignets",
+          "name": "Brassards d’Âmeforge",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226975,
+          "slot": "Mains",
+          "name": "Gantelets d’Âmeforge",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 12548,
+          "slot": "1er anneau",
+          "name": "Volonté de Magni",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 19325,
+          "slot": "2e anneau",
+          "name": "Anneau de Don Julio",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 22321,
+          "slot": "1er bijou",
+          "name": "Coeur de Wyrmthalak",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 19289,
+          "slot": "2e bijou",
+          "name": "Carte de Sombrelune : Maelström",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272411,
+          "slot": "Dos",
+          "name": "Cape en tisse-arcane",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 647,
+          "slot": "Main droite",
+          "name": "Destin",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 23203,
+          "slot": "À distance",
+          "name": "Libram de ferveur",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 275042,
+          "slot": "Tabard",
+          "name": "Tabard du donjon de Fort-Lointain",
+          "level": null,
+          "quality": null,
+          "icon": null
+        }
+      ],
       "rank": 2,
       "rankName": "Raider"
     },
@@ -63,7 +506,152 @@
         "Mining (300/300)",
         "Blacksmithing (300/300)"
       ],
-      "equipment": [],
+      "equipment": [
+        {
+          "id": 16727,
+          "slot": "Tête",
+          "name": "Casque de Sancteforge",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 22149,
+          "slot": "Cou",
+          "name": "Perles de mojo ogre",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 11632,
+          "slot": "Epaules",
+          "name": "Epaulières du terril",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 221316,
+          "slot": "Chemise",
+          "name": "Uniforme exigeant de Premo",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 280027,
+          "slot": "Torse",
+          "name": "Pansière hurle-couronne",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 13384,
+          "slot": "Taille",
+          "name": "Ceinturon arc-en-ciel",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 250526,
+          "slot": "Jambes",
+          "name": "Jambières d’acolyte en anneaux argentés",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 12021,
+          "slot": "Pieds",
+          "name": "Bottillons renforcés",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 22205,
+          "slot": "Poignets",
+          "name": "Liens d'acier noir",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226982,
+          "slot": "Mains",
+          "name": "Poings d’Âmeforge",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 20505,
+          "slot": "1er anneau",
+          "name": "Chevalière chevaleresque",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 22334,
+          "slot": "2e anneau",
+          "name": "Anneau de guérison",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 270275,
+          "slot": "1er bijou",
+          "name": "Médaillon vilebranche purifié",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 18472,
+          "slot": "2e bijou",
+          "name": "Sceau royal d'Eldre'Thalas",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 280045,
+          "slot": "Dos",
+          "name": "Drapé navrecorne régalien",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 13047,
+          "slot": "Main droite",
+          "name": "Branche de l'Arbre-monde",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 23203,
+          "slot": "À distance",
+          "name": "Libram de ferveur",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 275042,
+          "slot": "Tabard",
+          "name": "Tabard du donjon de Fort-Lointain",
+          "level": null,
+          "quality": null,
+          "icon": null
+        }
+      ],
       "rank": 2,
       "rankName": "Raider"
     },
@@ -79,7 +667,152 @@
         "Tailoring (273/300)",
         "Herbalism (300/300)"
       ],
-      "equipment": [],
+      "equipment": [
+        {
+          "id": 22267,
+          "slot": "Tête",
+          "name": "Turban de tisse-sort",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 22403,
+          "slot": "Cou",
+          "name": "Collier de coquillages nacrés",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226936,
+          "slot": "Epaules",
+          "name": "Mantelet du sorcier",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 221316,
+          "slot": "Chemise",
+          "name": "Uniforme exigeant de Premo",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 16688,
+          "slot": "Torse",
+          "name": "Robe de magistère",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 278659,
+          "slot": "Taille",
+          "name": "Écharpe tissée de toile",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226933,
+          "slot": "Jambes",
+          "name": "Jambières du sorcier",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226931,
+          "slot": "Pieds",
+          "name": "Sandales du sorcier",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226929,
+          "slot": "Poignets",
+          "name": "Manchettes du sorcier",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 280451,
+          "slot": "Mains",
+          "name": "Gants de fuse-mana",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 12543,
+          "slot": "1er anneau",
+          "name": "Pierre chantante de Forgefer",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 22433,
+          "slot": "2e anneau",
+          "name": "Anneau de domination de Don Mauricio",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 22268,
+          "slot": "1er bijou",
+          "name": "Emblème draconique imprégné",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 13968,
+          "slot": "2e bijou",
+          "name": "Oeil de la Bête",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272411,
+          "slot": "Dos",
+          "name": "Cape en tisse-arcane",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 285094,
+          "slot": "Main droite",
+          "name": "Canne à pêche ravagée",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 5198,
+          "slot": "À distance",
+          "name": "Bâton à touiller de Macaron",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 275042,
+          "slot": "Tabard",
+          "name": "Tabard du donjon de Fort-Lointain",
+          "level": null,
+          "quality": null,
+          "icon": null
+        }
+      ],
       "rank": 2,
       "rankName": "Raider"
     },
@@ -95,7 +828,168 @@
         "Alchemy (300/300)",
         "Herbalism (300/300)"
       ],
-      "equipment": [],
+      "equipment": [
+        {
+          "id": 280877,
+          "slot": "Tête",
+          "name": "Masque sombrepoint",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 17044,
+          "slot": "Cou",
+          "name": "Volonté du Martyr",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 12927,
+          "slot": "Epaules",
+          "name": "Epaulières de précision",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 270334,
+          "slot": "Chemise",
+          "name": "Chemise tachée de sueur",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 16721,
+          "slot": "Torse",
+          "name": "Tunique Sombreruse",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272395,
+          "slot": "Taille",
+          "name": "Sangle d’assassin",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 278294,
+          "slot": "Jambes",
+          "name": "Salopette de Chandelaube",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 16711,
+          "slot": "Pieds",
+          "name": "Bottes Sombreruse",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226830,
+          "slot": "Poignets",
+          "name": "Brassards Sombremante",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 15063,
+          "slot": "Mains",
+          "name": "Gantelets diablosaures",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272408,
+          "slot": "1er anneau",
+          "name": "Chevalière de coupe-gorge",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 13098,
+          "slot": "2e anneau",
+          "name": "Anneau de puissance mortelle",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 13965,
+          "slot": "1er bijou",
+          "name": "Plaque de Blackhand",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 22321,
+          "slot": "2e bijou",
+          "name": "Coeur de Wyrmthalak",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 22269,
+          "slot": "Dos",
+          "name": "Cape de rôdeur des ombres",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 18758,
+          "slot": "Main droite",
+          "name": "Lame de spectre",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 13218,
+          "slot": "Main gauche",
+          "name": "Croc de l'araignée de cristal",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 18738,
+          "slot": "À distance",
+          "name": "Arbalète en écaille centrale de carapace",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 275042,
+          "slot": "Tabard",
+          "name": "Tabard du donjon de Fort-Lointain",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 12654,
+          "slot": "Munitions",
+          "name": "Tir maudit",
+          "level": null,
+          "quality": null,
+          "icon": null
+        }
+      ],
       "rank": 2,
       "rankName": "Raider"
     },
@@ -111,7 +1005,144 @@
         "Enchanting (300/300)",
         "Mining (300/300)"
       ],
-      "equipment": [],
+      "equipment": [
+        {
+          "id": 227002,
+          "slot": "Tête",
+          "name": "Coiffe des Cinq tonnerres",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 22150,
+          "slot": "Cou",
+          "name": "Perles de puissance ogre",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 227003,
+          "slot": "Epaules",
+          "name": "Espauliers des Cinq tonnerres",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 4335,
+          "slot": "Chemise",
+          "name": "Riche chemise violette en soie",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 227024,
+          "slot": "Torse",
+          "name": "Anneaux des Cinq tonnerres",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 227018,
+          "slot": "Taille",
+          "name": "Ceinturon des Cinq tonnerres",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 252606,
+          "slot": "Jambes",
+          "name": "Jambières en écailles de scorpide immaculées",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 278274,
+          "slot": "Pieds",
+          "name": "Souliers monte-sommets",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 227017,
+          "slot": "Poignets",
+          "name": "Poignets des Cinq tonnerres",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 227022,
+          "slot": "Mains",
+          "name": "Poings des Cinq tonnerres",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272406,
+          "slot": "1er anneau",
+          "name": "Anneau de canaliste",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 19325,
+          "slot": "2e anneau",
+          "name": "Anneau de Don Julio",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 11815,
+          "slot": "1er bijou",
+          "name": "Main de justice",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 13965,
+          "slot": "2e bijou",
+          "name": "Plaque de Blackhand",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272411,
+          "slot": "Dos",
+          "name": "Cape en tisse-arcane",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 19323,
+          "slot": "Main droite",
+          "name": "La Force irrésistible",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272432,
+          "slot": "À distance",
+          "name": "Totem du maelström",
+          "level": null,
+          "quality": null,
+          "icon": null
+        }
+      ],
       "rank": 2,
       "rankName": "Raider"
     },
@@ -127,7 +1158,144 @@
         "Leatherworking (275/300)",
         "Skinning (300/300)"
       ],
-      "equipment": [],
+      "equipment": [
+        {
+          "id": 227021,
+          "slot": "Tête",
+          "name": "Visage des Cinq tonnerres",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 13141,
+          "slot": "Cou",
+          "name": "Dent de Gnarr",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 227019,
+          "slot": "Epaules",
+          "name": "Spallières des Cinq tonnerres",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 227024,
+          "slot": "Torse",
+          "name": "Anneaux des Cinq tonnerres",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 227018,
+          "slot": "Taille",
+          "name": "Ceinturon des Cinq tonnerres",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 227005,
+          "slot": "Jambes",
+          "name": "Kilt des Cinq tonnerres",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 22231,
+          "slot": "Pieds",
+          "name": "Bottes de précision de Kayser",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 12966,
+          "slot": "Poignets",
+          "name": "Garde-bras de la brume noire",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 227006,
+          "slot": "Mains",
+          "name": "Gantelets des Cinq tonnerres",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 13283,
+          "slot": "1er anneau",
+          "name": "Anneau de magus",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 19325,
+          "slot": "2e anneau",
+          "name": "Anneau de Don Julio",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 13965,
+          "slot": "1er bijou",
+          "name": "Plaque de Blackhand",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 22321,
+          "slot": "2e bijou",
+          "name": "Coeur de Wyrmthalak",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272411,
+          "slot": "Dos",
+          "name": "Cape en tisse-arcane",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 19323,
+          "slot": "Main droite",
+          "name": "La Force irrésistible",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272432,
+          "slot": "À distance",
+          "name": "Totem du maelström",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 275042,
+          "slot": "Tabard",
+          "name": "Tabard du donjon de Fort-Lointain",
+          "level": null,
+          "quality": null,
+          "icon": null
+        }
+      ],
       "rank": 2,
       "rankName": "Raider"
     },
@@ -143,7 +1311,152 @@
         "Leatherworking (300/300)",
         "Skinning (300/300)"
       ],
-      "equipment": [],
+      "equipment": [
+        {
+          "id": 278302,
+          "slot": "Tête",
+          "name": "Couronne de la chasse du croissant",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 22340,
+          "slot": "Cou",
+          "name": "Pendentif de célérité",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 278421,
+          "slot": "Epaules",
+          "name": "Spallières des chemins perdus",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226886,
+          "slot": "Torse",
+          "name": "Tunique de belluaire",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272397,
+          "slot": "Taille",
+          "name": "Ceinture de forestier",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226882,
+          "slot": "Jambes",
+          "name": "Pantalon de belluaire",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 278919,
+          "slot": "Pieds",
+          "name": "Bottes de pulsations marcheuses",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226885,
+          "slot": "Poignets",
+          "name": "Manchettes de belluaire",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226883,
+          "slot": "Mains",
+          "name": "Gantelets de belluaire",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 19325,
+          "slot": "1er anneau",
+          "name": "Anneau de Don Julio",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272408,
+          "slot": "2e anneau",
+          "name": "Chevalière de coupe-gorge",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 13965,
+          "slot": "1er bijou",
+          "name": "Plaque de Blackhand",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 22321,
+          "slot": "2e bijou",
+          "name": "Coeur de Wyrmthalak",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 13340,
+          "slot": "Dos",
+          "name": "Cape du baron noir",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 278669,
+          "slot": "Main droite",
+          "name": "Couperet noiregueule",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 18388,
+          "slot": "À distance",
+          "name": "Brisepierre",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 275042,
+          "slot": "Tabard",
+          "name": "Tabard du donjon de Fort-Lointain",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 11285,
+          "slot": "Munitions",
+          "name": "Flèche barbelée",
+          "level": null,
+          "quality": null,
+          "icon": null
+        }
+      ],
       "rank": 2,
       "rankName": "Raider"
     },
@@ -159,7 +1472,168 @@
         "Mining (300/300)",
         "Blacksmithing (281/300)"
       ],
-      "equipment": [],
+      "equipment": [
+        {
+          "id": 226869,
+          "slot": "Tête",
+          "name": "Ventaille d’héroïsme",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 275736,
+          "slot": "Cou",
+          "name": "Corne de Ve’han",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226867,
+          "slot": "Epaules",
+          "name": "Espauliers d’héroïsme",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 6120,
+          "slot": "Chemise",
+          "name": "Chemise de recrue",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226872,
+          "slot": "Torse",
+          "name": "Corselet d’héroïsme",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226866,
+          "slot": "Taille",
+          "name": "Sangle d’héroïsme",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226868,
+          "slot": "Jambes",
+          "name": "Garde-jambes d’héroïsme",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226871,
+          "slot": "Pieds",
+          "name": "Solerets d’héroïsme",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226865,
+          "slot": "Poignets",
+          "name": "Garde-poignets d’héroïsme",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226870,
+          "slot": "Mains",
+          "name": "Garde-mains d’héroïsme",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 18813,
+          "slot": "1er anneau",
+          "name": "Anneau de lien",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 275971,
+          "slot": "2e anneau",
+          "name": "Chevalière de vigilance d’initiation",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 278208,
+          "slot": "1er bijou",
+          "name": "Graine d’éternité",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272440,
+          "slot": "2e bijou",
+          "name": "Stabilisateur de poigne de défense",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272415,
+          "slot": "Dos",
+          "name": "Cape infrangible",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 280022,
+          "slot": "Main droite",
+          "name": "Cimeterre de gardécaille",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 278992,
+          "slot": "Main gauche",
+          "name": "Bastion des saisons",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 280020,
+          "slot": "À distance",
+          "name": "Fusil de la jungle profonde",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 275042,
+          "slot": "Tabard",
+          "name": "Tabard du donjon de Fort-Lointain",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 2519,
+          "slot": "Munitions",
+          "name": "Balle lourde",
+          "level": null,
+          "quality": null,
+          "icon": null
+        }
+      ],
       "rank": 2,
       "rankName": "Raider"
     },
@@ -175,7 +1649,152 @@
         "Leatherworking (300/300)",
         "Skinning (300/300)"
       ],
-      "equipment": [],
+      "equipment": [
+        {
+          "id": 252561,
+          "slot": "Tête",
+          "name": "Couronne vivante",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 18723,
+          "slot": "Cou",
+          "name": "Chaîne de cou animée",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 22405,
+          "slot": "Epaules",
+          "name": "Mantelet de la Croisade écarlate",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 13346,
+          "slot": "Torse",
+          "name": "Robe de l'exalté",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226780,
+          "slot": "Taille",
+          "name": "Corde Cœur-Farouche",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 252486,
+          "slot": "Jambes",
+          "name": "Jambières en plumacier",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 22247,
+          "slot": "Pieds",
+          "name": "Bottes de guérisseur miraculeux",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226782,
+          "slot": "Poignets",
+          "name": "Manchettes Cœur-Farouche",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 226784,
+          "slot": "Mains",
+          "name": "Gantelets Cœur-Farouche",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 275974,
+          "slot": "1er anneau",
+          "name": "Chevalière de détermination de traque",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272407,
+          "slot": "2e anneau",
+          "name": "Bague de Lumière bénie",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 19288,
+          "slot": "1er bijou",
+          "name": "Carte de Sombrelune : Dragon bleu",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272439,
+          "slot": "2e bijou",
+          "name": "Champ de sérénité",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 18510,
+          "slot": "Dos",
+          "name": "Peau du Fauve",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 13360,
+          "slot": "Main droite",
+          "name": "Don des magi elfes",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 15805,
+          "slot": "Main gauche",
+          "name": "Rose de Pénélope",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 272429,
+          "slot": "À distance",
+          "name": "Idole de synthèse",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 275042,
+          "slot": "Tabard",
+          "name": "Tabard du donjon de Fort-Lointain",
+          "level": null,
+          "quality": null,
+          "icon": null
+        }
+      ],
       "rank": 0,
       "rankName": "Maître de guilde"
     },
@@ -191,7 +1810,136 @@
         "Alchemy (225/300)",
         "Herbalism (231/300)"
       ],
-      "equipment": [],
+      "equipment": [
+        {
+          "id": 3556,
+          "slot": "Tête",
+          "name": "Chapeau de mage d’effroi",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 281321,
+          "slot": "Cou",
+          "name": "Médaillon de pierre des géants",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 9536,
+          "slot": "Epaules",
+          "name": "Mantelet Aile-de-fée",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 6097,
+          "slot": "Chemise",
+          "name": "Chemise d'acolyte",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 6900,
+          "slot": "Torse",
+          "name": "Robe sanglante dorée enchantée",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 13105,
+          "slot": "Taille",
+          "name": "Ceinture de Sutarn",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 270036,
+          "slot": "Jambes",
+          "name": "Culotte de magistrat",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 9454,
+          "slot": "Pieds",
+          "name": "Botillons acides",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 271096,
+          "slot": "Poignets",
+          "name": "Brassards brindecieux",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 273034,
+          "slot": "Mains",
+          "name": "Poignes éphémères",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 271670,
+          "slot": "1er anneau",
+          "name": "Boucle de vie",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 1449,
+          "slot": "2e anneau",
+          "name": "Anneau de canalisation mineure",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 280766,
+          "slot": "1er bijou",
+          "name": "Sacoche de potions",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 286994,
+          "slot": "Dos",
+          "name": "Cape en lambeaux du Kirin Tor",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 273040,
+          "slot": "Main droite",
+          "name": "Échine du dévoreur",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 5214,
+          "slot": "À distance",
+          "name": "Baguette d'Eventide",
+          "level": null,
+          "quality": null,
+          "icon": null
+        }
+      ],
       "rank": 4,
       "rankName": "Reroll"
     },
@@ -207,7 +1955,152 @@
         "Alchemy (300/300)",
         "Herbalism (138/225)"
       ],
-      "equipment": [],
+      "equipment": [
+        {
+          "id": 7997,
+          "slot": "Tête",
+          "name": "Masque rouge de Défias",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 12047,
+          "slot": "Cou",
+          "name": "Collier spectral de puissance",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 15116,
+          "slot": "Epaules",
+          "name": "Epaulières rigides de brigandage",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 49,
+          "slot": "Chemise",
+          "name": "Chemise de détrousseur",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 2041,
+          "slot": "Torse",
+          "name": "Tunique de la marche de l'Ouest",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 274042,
+          "slot": "Taille",
+          "name": "Ceinture d’arnaque",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 9624,
+          "slot": "Jambes",
+          "name": "Chausses du coureur",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 6601,
+          "slot": "Pieds",
+          "name": "Bottes de derviche de brigandage",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 270032,
+          "slot": "Poignets",
+          "name": "Garde-bras de la secte",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 3754,
+          "slot": "Mains",
+          "name": "Gants de berger",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 270053,
+          "slot": "1er anneau",
+          "name": "Anneau de la ruine",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 277210,
+          "slot": "2e anneau",
+          "name": "Chevalière de Bois-du-Bûcher",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 273298,
+          "slot": "1er bijou",
+          "name": "Longue-vue de Mirette",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 280766,
+          "slot": "2e bijou",
+          "name": "Sacoche de potions",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 2805,
+          "slot": "Dos",
+          "name": "Cape en fourrure de yéti",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 9453,
+          "slot": "Main droite",
+          "name": "Vengeresse empoisonnée",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 281314,
+          "slot": "Main gauche",
+          "name": "Croc de Dragon soumis",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 273033,
+          "slot": "À distance",
+          "name": "Arbalète à répétition pointetombe",
+          "level": null,
+          "quality": null,
+          "icon": null
+        }
+      ],
       "rank": 4,
       "rankName": "Reroll"
     },
@@ -223,7 +2116,144 @@
         "Enchanting (155/225)",
         "Herbalism (170/225)"
       ],
-      "equipment": [],
+      "equipment": [
+        {
+          "id": 9859,
+          "slot": "Tête",
+          "name": "Coiffe d'archer de brigandage",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 273049,
+          "slot": "Cou",
+          "name": "Pendentif à facettes d’archimagistère",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 273047,
+          "slot": "Epaules",
+          "name": "Protège-épaules cristallins instables",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 2575,
+          "slot": "Chemise",
+          "name": "Chemise rouge en lin",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 273038,
+          "slot": "Torse",
+          "name": "Atours du déchu Gangrécorce",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 3562,
+          "slot": "Taille",
+          "name": "Ceinture de justification",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 281309,
+          "slot": "Jambes",
+          "name": "Bermuda de tranchegueule",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 10402,
+          "slot": "Pieds",
+          "name": "Bottes défias noircies",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 4259,
+          "slot": "Poignets",
+          "name": "Brassards verts en cuir",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 3754,
+          "slot": "Mains",
+          "name": "Gants de berger",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 2933,
+          "slot": "1er anneau",
+          "name": "Sceau de Wrynn",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 1076,
+          "slot": "2e anneau",
+          "name": "Anneau du renégat défias",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 280766,
+          "slot": "1er bijou",
+          "name": "Sacoche de potions",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 271716,
+          "slot": "Dos",
+          "name": "Cape anti-poussière de la Ligue des explorateurs",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 5200,
+          "slot": "Main droite",
+          "name": "Harpon de perforation",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 13037,
+          "slot": "À distance",
+          "name": "Dardeur cristallin",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 3030,
+          "slot": "Munitions",
+          "name": "Flèche rasoir",
+          "level": null,
+          "quality": null,
+          "icon": null
+        }
+      ],
       "rank": 4,
       "rankName": "Reroll"
     },
@@ -239,7 +2269,128 @@
         "Alchemy (150/150)",
         "Herbalism (105/150)"
       ],
-      "equipment": [],
+      "equipment": [
+        {
+          "id": 273088,
+          "slot": "Cou",
+          "name": "Kaléidoscope d’œil de serpent",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 10657,
+          "slot": "Epaules",
+          "name": "Mantelet de Talbar",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 271668,
+          "slot": "Chemise",
+          "name": "Chemise de survivaliste de Thendal",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 2041,
+          "slot": "Torse",
+          "name": "Tunique de la marche de l'Ouest",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 6581,
+          "slot": "Taille",
+          "name": "Ceinture de l'éclaireur du singe",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 270260,
+          "slot": "Jambes",
+          "name": "Jambières de Dirgehammer",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 2987,
+          "slot": "Pieds",
+          "name": "Bottes en cuir gravé",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 270015,
+          "slot": "Poignets",
+          "name": "Bracières de sicaire",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 2976,
+          "slot": "Mains",
+          "name": "Gants de chasse",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 284715,
+          "slot": "1er anneau",
+          "name": "Bague de second",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 279867,
+          "slot": "2e anneau",
+          "name": "Chevalière du baron abattu",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 6449,
+          "slot": "Dos",
+          "name": "Cape en écailles de lézard luminescentes",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 5200,
+          "slot": "Main droite",
+          "name": "Harpon de perforation",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 13136,
+          "slot": "À distance",
+          "name": "Sarbacane du petit Timmy",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 2519,
+          "slot": "Munitions",
+          "name": "Balle lourde",
+          "level": null,
+          "quality": null,
+          "icon": null
+        }
+      ],
       "rank": 4,
       "rankName": "Reroll"
     }
