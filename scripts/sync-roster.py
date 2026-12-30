@@ -76,6 +76,7 @@ if not roster_url:
     raise SystemExit(1)
 data = get_json(roster_url, token)
 members = []
+item_quality_cache = {}
 
 for item in data.get("members", []):
     character = item.get("character", item)
@@ -171,12 +172,23 @@ for item in data.get("members", []):
                     if media_data:
                         icon = next((asset.get("value") for asset in media_data.get("assets", [])
                                      if asset.get("key") == "icon"), None)
+                # L'API d'équipement peut omettre la rareté : la récupérer depuis la fiche statique de l'objet.
+                quality_data = item.get("quality") or {}
+                quality_name = quality_data.get("name") if isinstance(quality_data, dict) else quality_data
+                if not quality_name and item_id:
+                    if item_id not in item_quality_cache:
+                        detail_url = (f"https://eu.api.blizzard.com/data/wow/item/{item_id}"
+                                      "?namespace=static-forever-eu&locale=fr_FR")
+                        item_detail = get_json(detail_url, token, optional=True,
+                                               label=f"Rareté objet {item_id}")
+                        item_quality_cache[item_id] = (item_detail or {}).get("quality", {}).get("name") if item_detail else None
+                    quality_name = item_quality_cache[item_id]
                 equipment.append({
                     "id": item.get("id"),
                     "slot": slot,
                     "name": item.get("name") or equipped.get("name") or "Objet inconnu",
                     "level": equipped.get("level", {}).get("value") or equipped.get("level"),
-                    "quality": (item.get("quality") or {}).get("name"),
+                    "quality": quality_name,
                     "icon": icon,
                 })
 
