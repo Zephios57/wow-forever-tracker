@@ -8,7 +8,7 @@ token_req = urllib.request.Request(
     headers={"Authorization": "Basic " + __import__("base64").b64encode(f"{client_id}:{client_secret}".encode()).decode(),
              "Content-Type": "application/x-www-form-urlencoded"},
 )
-def get_json(url, token, optional=False):
+def get_json(url, token, optional=False, label=None):
     req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}", "User-Agent": "TooOldForeverRoster/1.0"})
     try:
         with urllib.request.urlopen(req, timeout=30) as response:
@@ -16,9 +16,13 @@ def get_json(url, token, optional=False):
     except urllib.error.HTTPError as error:
         details = error.read().decode("utf-8", errors="replace")
         if optional and error.code == 404:
+            if label:
+                print(f"{label}: HTTP 404 sur {url}", file=sys.stderr)
             return None
         print(f"Erreur API Blizzard HTTP {error.code} sur {url}: {details}", file=sys.stderr)
         if optional:
+            if label:
+                print(f"{label}: HTTP {error.code} sur {url}: {details}", file=sys.stderr)
             return None
         raise SystemExit(1)
 
@@ -158,10 +162,13 @@ for item in data.get("members", []):
     # le slug de fiche construit plus haut sert alors de solution de repli.
     character_slug = character_slug or slug
     if realm_slug and character_slug:
+        if len(members) == 0:
+            print(f"Diagnostic équipement: character_href={character_href!r}; realm={realm_slug!r}; personnage={character_slug!r}")
         equipment_url = (f"https://eu.api.blizzard.com/profile/wow/character/{urllib.parse.quote(realm_slug)}/{urllib.parse.quote(character_slug)}/equipment"
                          "?namespace=profile-forever-eu&locale=fr_FR")
-        equipment_data = get_json(equipment_url, token, optional=True)
+        equipment_data = get_json(equipment_url, token, optional=True, label=f"Équipement {name}")
         if equipment_data:
+            print(f"Équipement {name}: {len(equipment_data.get('equipped_items', []))} objets reçus")
             for equipped in equipment_data.get("equipped_items", []):
                 item = equipped.get("item", {})
                 slot = equipped.get("slot", {}).get("name") or equipped.get("slot", {}).get("type") or "Équipement"
@@ -180,6 +187,10 @@ for item in data.get("members", []):
                     "quality": (item.get("quality") or {}).get("name"),
                     "icon": icon,
                 })
+
+    else:
+        if len(members) == 0:
+            print(f"Diagnostic équipement: impossible de construire l'URL; character_href={character_href!r}; realm={realm_slug!r}; personnage={character_slug!r}")
 
     members.append({
         "name": name,
