@@ -1,7 +1,7 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": "2026-12-30T17:09:17.257118+00:00",
+  "updatedAt": "2026-12-30T19:21:04.220564+00:00",
   "members": [
     {
       "name": "Amérator",
@@ -654,6 +654,175 @@
       ],
       "rank": 2,
       "rankName": "Raider"
+    },
+    {
+      "name": "Hocktwah",
+      "displayName": "Hocktwah Girl",
+      "armorySlug": "hocktwah-girl",
+      "level": 60,
+      "className": "Chasseur",
+      "raceName": "Éolide de l’Ordre suprême",
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/105/4105577-avatar.jpg",
+      "professions": [
+        "Leatherworking (300/300)",
+        "Skinning (300/300)"
+      ],
+      "equipment": [
+        {
+          "id": 252605,
+          "slot": "Tête",
+          "name": "Heaume en écailles de dragon noir",
+          "level": null,
+          "quality": "Epique",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133077.jpg"
+        },
+        {
+          "id": 15411,
+          "slot": "Cou",
+          "name": "Marque de Fordring",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg"
+        },
+        {
+          "id": 13358,
+          "slot": "Epaules",
+          "name": "Epaulières Langue-de-wyrm",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135055.jpg"
+        },
+        {
+          "id": 5107,
+          "slot": "Chemise",
+          "name": "Chemise de matelot",
+          "level": null,
+          "quality": "Commun",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135016.jpg"
+        },
+        {
+          "id": 252483,
+          "slot": "Torse",
+          "name": "Armure de l’aube",
+          "level": null,
+          "quality": "Epique",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132723.jpg"
+        },
+        {
+          "id": 272397,
+          "slot": "Taille",
+          "name": "Ceinture de forestier",
+          "level": null,
+          "quality": "Epique",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132514.jpg"
+        },
+        {
+          "id": 12963,
+          "slot": "Jambes",
+          "name": "Jambières de maître-lames",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg"
+        },
+        {
+          "id": 13967,
+          "slot": "Pieds",
+          "name": "Bottes du Déchirevent",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132585.jpg"
+        },
+        {
+          "id": 13211,
+          "slot": "Poignets",
+          "name": "Brassards griffes-tranchantes",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg"
+        },
+        {
+          "id": 18368,
+          "slot": "Mains",
+          "name": "Gants gordoks",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132935.jpg"
+        },
+        {
+          "id": 17713,
+          "slot": "1er anneau",
+          "name": "Anneau de noirepierre",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133359.jpg"
+        },
+        {
+          "id": 13098,
+          "slot": "2e anneau",
+          "name": "Anneau de puissance mortelle",
+          "level": null,
+          "quality": null,
+          "icon": null
+        },
+        {
+          "id": 260205,
+          "slot": "1er bijou",
+          "name": "Tablette de recherches de Bien-né",
+          "level": null,
+          "quality": "Inhabituel",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134464.jpg"
+        },
+        {
+          "id": 13965,
+          "slot": "2e bijou",
+          "name": "Plaque de Blackhand",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg"
+        },
+        {
+          "id": 22269,
+          "slot": "Dos",
+          "name": "Cape de rôdeur des ombres",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg"
+        },
+        {
+          "id": 280059,
+          "slot": "Main droite",
+          "name": "Hallebarde lame-défense",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135131.jpg"
+        },
+        {
+          "id": 18680,
+          "slot": "À distance",
+          "name": "Arc d'os des Anciens",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135496.jpg"
+        },
+        {
+          "id": 23192,
+          "slot": "Tabard",
+          "name": "Tabard de la Croisade écarlate",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133770.jpg"
+        },
+        {
+          "id": 11285,
+          "slot": "Munitions",
+          "name": "Flèche barbelée",
+          "level": null,
+          "quality": "Commun",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg"
+        }
+      ],
+      "rank": 4,
+      "rankName": "Reroll"
     },
     {
       "name": "Maghrea",
@@ -1538,12 +1707,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg"
         },
         {
-          "id": 226871,
+          "id": 13381,
           "slot": "Pieds",
-          "name": "Solerets d’héroïsme",
+          "name": "Bottes de maître canonnier",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132584.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132590.jpg"
         },
         {
           "id": 226865,
@@ -1554,12 +1723,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg"
         },
         {
-          "id": 226870,
+          "id": 13162,
           "slot": "Mains",
-          "name": "Garde-mains d’héroïsme",
+          "name": "Griffes de rapineur",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg"
         },
         {
           "id": 18813,
@@ -1578,12 +1747,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133352.jpg"
         },
         {
-          "id": 278208,
+          "id": 11122,
           "slot": "1er bijou",
-          "name": "Graine d’éternité",
+          "name": "Carotte et bâton",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/464030.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg"
         },
         {
           "id": 272440,
