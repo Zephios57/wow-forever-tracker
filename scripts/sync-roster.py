@@ -161,6 +161,16 @@ for item in data.get("members", []):
                     if media_data:
                         icon = next((asset.get("value") for asset in media_data.get("assets", [])
                                      if asset.get("key") == "icon"), None)
+                # Certains objets Forever n'exposent pas de lien media dans l'équipement.
+                # Interroger directement la ressource média Blizzard comme solution de repli.
+                item_id = item.get("id")
+                if not icon and item_id:
+                    direct_media_url = (f"https://eu.api.blizzard.com/data/wow/media/item/{item_id}"
+                                        "?namespace=static-forever-eu&locale=fr_FR")
+                    media_data = get_json(direct_media_url, token, optional=True)
+                    if media_data:
+                        icon = next((asset.get("value") for asset in media_data.get("assets", [])
+                                     if asset.get("key") == "icon"), None)
                 equipment.append({
                     "id": item.get("id"),
                     "slot": slot,
