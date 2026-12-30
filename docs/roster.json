@@ -1,7 +1,7 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": "2026-12-30T13:23:56.910675+00:00",
+  "updatedAt": "2026-12-30T15:11:04.191432+00:00",
   "members": [
     {
       "name": "Amérator",
@@ -1602,12 +1602,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133768.jpg"
         },
         {
-          "id": 280022,
+          "id": 279259,
           "slot": "Main droite",
-          "name": "Cimeterre de gardécaille",
+          "name": "Lame en bois-de-fer",
           "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135343.jpg"
+          "quality": "Epique",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135277.jpg"
         },
         {
           "id": 278992,
