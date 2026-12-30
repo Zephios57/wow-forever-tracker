@@ -61,6 +61,11 @@ if not guild_realm_slug and guild_realm.get("id"):
     )
     if realm_data:
         guild_realm_slug = realm_data.get("slug")
+# Le royaume de la guilde est connu côté jeu sous le nom « Normal ».
+# Son identifiant Blizzard Forever peut ne pas être renvoyé dans la fiche de guilde.
+if not guild_realm_slug:
+    guild_realm_slug = "normal"
+
 roster_url = guild.get("roster", {}).get("href")
 if not roster_url:
     print("La fiche de guilde est accessible, mais Blizzard ne fournit pas de lien roster.", file=sys.stderr)
