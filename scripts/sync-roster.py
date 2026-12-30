@@ -138,37 +138,19 @@ for item in data.get("members", []):
                 portrait = "https://" + portrait
 
     equipment = []
-    # Le roster de guilde peut ne pas inclure realm/slug directement.
-    # Le lien key.href contient normalement /character/{realm}/{character}.
-    character_realm = character.get("realm") or {}
-    realm_slug = character_realm.get("slug") or guild_realm_slug
-    # Certains objets character exposent le royaume via key.href plutôt que slug.
-    character_realm_href = (character_realm.get("key") or {}).get("href")
-    if character_realm_href and not realm_slug:
-        realm_data = get_json(character_realm_href, token, optional=True)
-        if realm_data:
-            realm_slug = realm_data.get("slug")
-    character_slug = character.get("slug")
+    # WoW Forever n'utilise pas de royaume dans les URLs de personnages.
+    # Le lien character.href du roster est de la forme /character/prenom-nom.
     if character_href:
-        path_parts = [part for part in urllib.parse.urlparse(character_href).path.split("/") if part]
-        try:
-            character_index = path_parts.index("character")
-            if len(path_parts) > character_index + 2:
-                realm_slug = realm_slug or path_parts[character_index + 1]
-                character_slug = character_slug or path_parts[character_index + 2]
-        except ValueError:
-            pass
-    # Certains membres du roster n'exposent pas character.slug directement ;
-    # le slug de fiche construit plus haut sert alors de solution de repli.
-    character_slug = character_slug or slug
-    if realm_slug and character_slug:
-        if len(members) == 0:
-            print(f"Diagnostic équipement: character_href={character_href!r}; realm={realm_slug!r}; personnage={character_slug!r}")
-        equipment_url = (f"https://eu.api.blizzard.com/profile/wow/character/{urllib.parse.quote(realm_slug)}/{urllib.parse.quote(character_slug)}/equipment"
-                         "?namespace=profile-forever-eu&locale=fr_FR")
-        equipment_data = get_json(equipment_url, token, optional=True, label=f"Équipement {name}")
+        character_base = character_href.split("?")[0].rstrip("/")
+    elif slug:
+        character_base = f"https://eu.api.blizzard.com/profile/wow/character/{urllib.parse.quote(slug)}"
+    else:
+        character_base = None
+
+    if character_base:
+        equipment_url = character_base + "/equipment?namespace=profile-forever-eu&locale=fr_FR"
+        equipment_data = get_json(equipment_url, token, optional=True, label=f"Équipement {display_name}")
         if equipment_data:
-            print(f"Équipement {name}: {len(equipment_data.get('equipped_items', []))} objets reçus")
             for equipped in equipment_data.get("equipped_items", []):
                 item = equipped.get("item", {})
                 slot = equipped.get("slot", {}).get("name") or equipped.get("slot", {}).get("type") or "Équipement"
@@ -187,10 +169,6 @@ for item in data.get("members", []):
                     "quality": (item.get("quality") or {}).get("name"),
                     "icon": icon,
                 })
-
-    else:
-        if len(members) == 0:
-            print(f"Diagnostic équipement: impossible de construire l'URL; character_href={character_href!r}; realm={realm_slug!r}; personnage={character_slug!r}")
 
     members.append({
         "name": name,
