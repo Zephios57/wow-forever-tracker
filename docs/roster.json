@@ -1,7 +1,7 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": "2026-12-30T11:04:03.978733+00:00",
+  "updatedAt": "2026-12-30T12:37:35.274319+00:00",
   "members": [
     {
       "name": "Amérator",
@@ -45,7 +45,7 @@
           "slot": "Chemise",
           "name": "Chemise élégante",
           "level": null,
-          "quality": null,
+          "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135006.jpg"
         },
         {
@@ -69,7 +69,7 @@
           "slot": "Jambes",
           "name": "Jambières en plumacier",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134651.jpg"
         },
         {
@@ -109,7 +109,7 @@
           "slot": "2e anneau",
           "name": "Anneau de canaliste",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133366.jpg"
         },
         {
@@ -125,7 +125,7 @@
           "slot": "2e bijou",
           "name": "Analyseur de faiblesse",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/321487.jpg"
         },
         {
@@ -157,7 +157,7 @@
           "slot": "À distance",
           "name": "Totem de l'orage",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134919.jpg"
         },
         {
@@ -165,13 +165,12 @@
           "slot": "Tabard",
           "name": "Tabard du donjon de Fort-Lointain",
           "level": null,
-          "quality": null,
+          "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7941422.jpg"
         }
       ],
       "rank": 2,
-      "rankName": "Raider",
-      "role": "dps"
+      "rankName": "Raider"
     },
     {
       "name": "Christae",
@@ -187,12 +186,12 @@
       ],
       "equipment": [
         {
-          "id": 272783,
+          "id": 12640,
           "slot": "Tête",
-          "name": "Ventaille de qualité de grand maréchal de chevalerie",
+          "name": "Heaume Coeur-de-lion",
           "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133073.jpg"
+          "quality": "Epique",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133138.jpg"
         },
         {
           "id": 22403,
@@ -207,7 +206,7 @@
           "slot": "Epaules",
           "name": "Espauliers de qualité de maréchal de chevalerie",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135051.jpg"
         },
         {
@@ -215,7 +214,7 @@
           "slot": "Chemise",
           "name": "Chemise d'écuyer",
           "level": null,
-          "quality": null,
+          "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135005.jpg"
         },
         {
@@ -223,7 +222,7 @@
           "slot": "Torse",
           "name": "Pansière de qualité de grand maréchal de chevalerie",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132738.jpg"
         },
         {
@@ -231,23 +230,23 @@
           "slot": "Taille",
           "name": "Ceinture de qualité de chevalier-capitaine de chevalerie",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132516.jpg"
         },
         {
-          "id": 272784,
+          "id": 22753,
           "slot": "Jambes",
-          "name": "Cuissards de qualité de maréchal de chevalerie",
+          "name": "Cuissards de sentinelle lamellaires",
           "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg"
+          "quality": "Epique",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134691.jpg"
         },
         {
           "id": 272781,
           "slot": "Pieds",
           "name": "Bottes de qualité de chevalier-champion de chevalerie",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132590.jpg"
         },
         {
@@ -255,7 +254,7 @@
           "slot": "Poignets",
           "name": "Garde-bras de qualité de chevalier-capitaine de chevalerie",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg"
         },
         {
@@ -263,7 +262,7 @@
           "slot": "Mains",
           "name": "Gants de qualité de lieutenant-commandant de chevalerie",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg"
         },
         {
@@ -271,7 +270,7 @@
           "slot": "1er anneau",
           "name": "Chevalière de férocité de traque",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg"
         },
         {
@@ -279,16 +278,16 @@
           "slot": "2e anneau",
           "name": "Anneau de Don Julio",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133377.jpg"
         },
         {
-          "id": 13965,
+          "id": 274445,
           "slot": "1er bijou",
-          "name": "Plaque de Blackhand",
+          "name": "Insigne supérieur de l’Alliance",
           "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg"
+          "quality": "Rare",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg"
         },
         {
           "id": 22321,
@@ -319,7 +318,7 @@
           "slot": "À distance",
           "name": "Libram de législation",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133736.jpg"
         },
         {
@@ -332,8 +331,7 @@
         }
       ],
       "rank": 2,
-      "rankName": "Raider",
-      "role": "dps"
+      "rankName": "Raider"
     },
     {
       "name": "Coccinae",
@@ -353,7 +351,7 @@
           "slot": "Tête",
           "name": "Heaume Coeur-de-lion",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133138.jpg"
         },
         {
@@ -377,7 +375,7 @@
           "slot": "Chemise",
           "name": "Chemise rouge en lin",
           "level": null,
-          "quality": null,
+          "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135029.jpg"
         },
         {
@@ -401,7 +399,7 @@
           "slot": "Jambes",
           "name": "Jambières en écailles de scorpide immaculées",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/367075.jpg"
         },
         {
@@ -441,7 +439,7 @@
           "slot": "2e anneau",
           "name": "Anneau de Don Julio",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133377.jpg"
         },
         {
@@ -457,7 +455,7 @@
           "slot": "2e bijou",
           "name": "Carte de Sombrelune : Maelström",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134491.jpg"
         },
         {
@@ -481,7 +479,7 @@
           "slot": "À distance",
           "name": "Libram de ferveur",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134917.jpg"
         },
         {
@@ -489,13 +487,12 @@
           "slot": "Tabard",
           "name": "Tabard du donjon de Fort-Lointain",
           "level": null,
-          "quality": null,
+          "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7941422.jpg"
         }
       ],
       "rank": 2,
-      "rankName": "Raider",
-      "role": "dps"
+      "rankName": "Raider"
     },
     {
       "name": "Esluet",
@@ -523,7 +520,7 @@
           "slot": "Cou",
           "name": "Perles de mojo ogre",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133280.jpg"
         },
         {
@@ -539,7 +536,7 @@
           "slot": "Chemise",
           "name": "Uniforme exigeant de Premo",
           "level": null,
-          "quality": null,
+          "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135022.jpg"
         },
         {
@@ -563,7 +560,7 @@
           "slot": "Jambes",
           "name": "Jambières d’acolyte en anneaux argentés",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134662.jpg"
         },
         {
@@ -571,7 +568,7 @@
           "slot": "Pieds",
           "name": "Bottillons renforcés",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132582.jpg"
         },
         {
@@ -611,7 +608,7 @@
           "slot": "1er bijou",
           "name": "Médaillon vilebranche purifié",
           "level": null,
-          "quality": null,
+          "quality": "Inhabituel",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133792.jpg"
         },
         {
@@ -643,7 +640,7 @@
           "slot": "À distance",
           "name": "Libram de ferveur",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134917.jpg"
         },
         {
@@ -651,13 +648,12 @@
           "slot": "Tabard",
           "name": "Tabard du donjon de Fort-Lointain",
           "level": null,
-          "quality": null,
+          "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7941422.jpg"
         }
       ],
       "rank": 2,
-      "rankName": "Raider",
-      "role": "heal"
+      "rankName": "Raider"
     },
     {
       "name": "Maghrea",
@@ -701,7 +697,7 @@
           "slot": "Chemise",
           "name": "Uniforme exigeant de Premo",
           "level": null,
-          "quality": null,
+          "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135022.jpg"
         },
         {
@@ -813,13 +809,12 @@
           "slot": "Tabard",
           "name": "Tabard du donjon de Fort-Lointain",
           "level": null,
-          "quality": null,
+          "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7941422.jpg"
         }
       ],
       "rank": 2,
-      "rankName": "Raider",
-      "role": "dps"
+      "rankName": "Raider"
     },
     {
       "name": "Malo",
@@ -863,7 +858,7 @@
           "slot": "Chemise",
           "name": "Chemise tachée de sueur",
           "level": null,
-          "quality": null,
+          "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135009.jpg"
         },
         {
@@ -879,7 +874,7 @@
           "slot": "Taille",
           "name": "Sangle d’assassin",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132515.jpg"
         },
         {
@@ -911,7 +906,7 @@
           "slot": "Mains",
           "name": "Gantelets diablosaures",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg"
         },
         {
@@ -919,7 +914,7 @@
           "slot": "1er anneau",
           "name": "Chevalière de coupe-gorge",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
         },
         {
@@ -939,12 +934,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg"
         },
         {
-          "id": 22321,
+          "id": 11122,
           "slot": "2e bijou",
-          "name": "Coeur de Wyrmthalak",
+          "name": "Carotte et bâton",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134084.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg"
         },
         {
           "id": 22269,
@@ -983,7 +978,7 @@
           "slot": "Tabard",
           "name": "Tabard du donjon de Fort-Lointain",
           "level": null,
-          "quality": null,
+          "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7941422.jpg"
         },
         {
@@ -996,8 +991,7 @@
         }
       ],
       "rank": 2,
-      "rankName": "Raider",
-      "role": "dps"
+      "rankName": "Raider"
     },
     {
       "name": "Minishae",
@@ -1025,7 +1019,7 @@
           "slot": "Cou",
           "name": "Perles de puissance ogre",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133280.jpg"
         },
         {
@@ -1041,7 +1035,7 @@
           "slot": "Chemise",
           "name": "Riche chemise violette en soie",
           "level": null,
-          "quality": null,
+          "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135020.jpg"
         },
         {
@@ -1065,7 +1059,7 @@
           "slot": "Jambes",
           "name": "Jambières en écailles de scorpide immaculées",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/367075.jpg"
         },
         {
@@ -1097,7 +1091,7 @@
           "slot": "1er anneau",
           "name": "Anneau de canaliste",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133366.jpg"
         },
         {
@@ -1105,7 +1099,7 @@
           "slot": "2e anneau",
           "name": "Anneau de Don Julio",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133377.jpg"
         },
         {
@@ -1137,7 +1131,7 @@
           "slot": "Main droite",
           "name": "La Force irrésistible",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133050.jpg"
         },
         {
@@ -1145,13 +1139,12 @@
           "slot": "À distance",
           "name": "Totem du maelström",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/1020304.jpg"
         }
       ],
       "rank": 2,
-      "rankName": "Raider",
-      "role": "dps"
+      "rankName": "Raider"
     },
     {
       "name": "Pyoro",
@@ -1251,7 +1244,7 @@
           "slot": "2e anneau",
           "name": "Anneau de Don Julio",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133377.jpg"
         },
         {
@@ -1283,7 +1276,7 @@
           "slot": "Main droite",
           "name": "La Force irrésistible",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133050.jpg"
         },
         {
@@ -1291,7 +1284,7 @@
           "slot": "À distance",
           "name": "Totem du maelström",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/1020304.jpg"
         },
         {
@@ -1299,13 +1292,12 @@
           "slot": "Tabard",
           "name": "Tabard du donjon de Fort-Lointain",
           "level": null,
-          "quality": null,
+          "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7941422.jpg"
         }
       ],
       "rank": 2,
-      "rankName": "Raider",
-      "role": "heal"
+      "rankName": "Raider"
     },
     {
       "name": "Shilae",
@@ -1357,7 +1349,7 @@
           "slot": "Taille",
           "name": "Ceinture de forestier",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132514.jpg"
         },
         {
@@ -1397,7 +1389,7 @@
           "slot": "1er anneau",
           "name": "Anneau de Don Julio",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133377.jpg"
         },
         {
@@ -1405,7 +1397,7 @@
           "slot": "2e anneau",
           "name": "Chevalière de coupe-gorge",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
         },
         {
@@ -1453,7 +1445,7 @@
           "slot": "Tabard",
           "name": "Tabard du donjon de Fort-Lointain",
           "level": null,
-          "quality": null,
+          "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7941422.jpg"
         },
         {
@@ -1461,13 +1453,12 @@
           "slot": "Munitions",
           "name": "Flèche barbelée",
           "level": null,
-          "quality": null,
+          "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg"
         }
       ],
       "rank": 2,
-      "rankName": "Raider",
-      "role": "dps"
+      "rankName": "Raider"
     },
     {
       "name": "Yuna",
@@ -1495,7 +1486,7 @@
           "slot": "Cou",
           "name": "Corne de Ve’han",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134229.jpg"
         },
         {
@@ -1511,7 +1502,7 @@
           "slot": "Chemise",
           "name": "Chemise de recrue",
           "level": null,
-          "quality": null,
+          "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135009.jpg"
         },
         {
@@ -1575,7 +1566,7 @@
           "slot": "2e anneau",
           "name": "Chevalière de vigilance d’initiation",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133352.jpg"
         },
         {
@@ -1591,7 +1582,7 @@
           "slot": "2e bijou",
           "name": "Stabilisateur de poigne de défense",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/4620673.jpg"
         },
         {
@@ -1631,7 +1622,7 @@
           "slot": "Tabard",
           "name": "Tabard du donjon de Fort-Lointain",
           "level": null,
-          "quality": null,
+          "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7941422.jpg"
         },
         {
@@ -1639,13 +1630,12 @@
           "slot": "Munitions",
           "name": "Balle lourde",
           "level": null,
-          "quality": null,
+          "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132384.jpg"
         }
       ],
       "rank": 2,
-      "rankName": "Raider",
-      "role": "tank"
+      "rankName": "Raider"
     },
     {
       "name": "Zephios",
@@ -1665,7 +1655,7 @@
           "slot": "Tête",
           "name": "Couronne vivante",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133134.jpg"
         },
         {
@@ -1705,7 +1695,7 @@
           "slot": "Jambes",
           "name": "Jambières en plumacier",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134651.jpg"
         },
         {
@@ -1737,7 +1727,7 @@
           "slot": "1er anneau",
           "name": "Chevalière de détermination de traque",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133353.jpg"
         },
         {
@@ -1745,7 +1735,7 @@
           "slot": "2e anneau",
           "name": "Bague de Lumière bénie",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133402.jpg"
         },
         {
@@ -1753,7 +1743,7 @@
           "slot": "1er bijou",
           "name": "Carte de Sombrelune : Dragon bleu",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134484.jpg"
         },
         {
@@ -1761,7 +1751,7 @@
           "slot": "2e bijou",
           "name": "Champ de sérénité",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/465877.jpg"
         },
         {
@@ -1769,7 +1759,7 @@
           "slot": "Dos",
           "name": "Peau du Fauve",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133753.jpg"
         },
         {
@@ -1793,7 +1783,7 @@
           "slot": "À distance",
           "name": "Idole de synthèse",
           "level": null,
-          "quality": null,
+          "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132848.jpg"
         },
         {
@@ -1801,13 +1791,608 @@
           "slot": "Tabard",
           "name": "Tabard du donjon de Fort-Lointain",
           "level": null,
-          "quality": null,
+          "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7941422.jpg"
         }
       ],
       "rank": 0,
-      "rankName": "Maître de guilde",
-      "role": "heal"
+      "rankName": "Maître de guilde"
+    },
+    {
+      "name": "Satanfer",
+      "displayName": "Satanfer Gentleman",
+      "armorySlug": "satanfer-gentleman",
+      "level": 37,
+      "className": "Démoniste",
+      "raceName": "Gnome",
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6937/130/6269058-avatar.jpg",
+      "professions": [
+        "Alchemy (225/300)",
+        "Herbalism (231/300)"
+      ],
+      "equipment": [
+        {
+          "id": 3556,
+          "slot": "Tête",
+          "name": "Chapeau de mage d’effroi",
+          "level": null,
+          "quality": "Inhabituel",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133116.jpg"
+        },
+        {
+          "id": 281321,
+          "slot": "Cou",
+          "name": "Médaillon de pierre des géants",
+          "level": null,
+          "quality": "Rare",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133302.jpg"
+        },
+        {
+          "id": 9536,
+          "slot": "Epaules",
+          "name": "Mantelet Aile-de-fée",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135033.jpg"
+        },
+        {
+          "id": 6097,
+          "slot": "Chemise",
+          "name": "Chemise d'acolyte",
+          "level": null,
+          "quality": "Commun",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135005.jpg"
+        },
+        {
+          "id": 6900,
+          "slot": "Torse",
+          "name": "Robe sanglante dorée enchantée",
+          "level": null,
+          "quality": "Rare",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132666.jpg"
+        },
+        {
+          "id": 13105,
+          "slot": "Taille",
+          "name": "Ceinture de Sutarn",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132500.jpg"
+        },
+        {
+          "id": 270036,
+          "slot": "Jambes",
+          "name": "Culotte de magistrat",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134594.jpg"
+        },
+        {
+          "id": 9454,
+          "slot": "Pieds",
+          "name": "Botillons acides",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
+        },
+        {
+          "id": 271096,
+          "slot": "Poignets",
+          "name": "Brassards brindecieux",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132610.jpg"
+        },
+        {
+          "id": 273034,
+          "slot": "Mains",
+          "name": "Poignes éphémères",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg"
+        },
+        {
+          "id": 271670,
+          "slot": "1er anneau",
+          "name": "Boucle de vie",
+          "level": null,
+          "quality": "Inhabituel",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133354.jpg"
+        },
+        {
+          "id": 1449,
+          "slot": "2e anneau",
+          "name": "Anneau de canalisation mineure",
+          "level": null,
+          "quality": "Inhabituel",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133355.jpg"
+        },
+        {
+          "id": 280766,
+          "slot": "1er bijou",
+          "name": "Sacoche de potions",
+          "level": null,
+          "quality": "Inhabituel",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
+        },
+        {
+          "id": 286994,
+          "slot": "Dos",
+          "name": "Cape en lambeaux du Kirin Tor",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg"
+        },
+        {
+          "id": 273040,
+          "slot": "Main droite",
+          "name": "Échine du dévoreur",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135144.jpg"
+        },
+        {
+          "id": 5214,
+          "slot": "À distance",
+          "name": "Baguette d'Eventide",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135463.jpg"
+        }
+      ],
+      "rank": 4,
+      "rankName": "Reroll"
+    },
+    {
+      "name": "Balkany",
+      "displayName": "Balkany Patrick",
+      "armorySlug": "balkany-patrick",
+      "level": 35,
+      "className": "Voleur",
+      "raceName": "Gnome",
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6939/144/2608528-avatar.jpg",
+      "professions": [
+        "Alchemy (300/300)",
+        "Herbalism (138/225)"
+      ],
+      "equipment": [
+        {
+          "id": 7997,
+          "slot": "Tête",
+          "name": "Masque rouge de Défias",
+          "level": null,
+          "quality": "Mauvais",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133694.jpg"
+        },
+        {
+          "id": 12047,
+          "slot": "Cou",
+          "name": "Collier spectral de puissance",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg"
+        },
+        {
+          "id": 15116,
+          "slot": "Epaules",
+          "name": "Epaulières rigides de brigandage",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135039.jpg"
+        },
+        {
+          "id": 49,
+          "slot": "Chemise",
+          "name": "Chemise de détrousseur",
+          "level": null,
+          "quality": "Commun",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135009.jpg"
+        },
+        {
+          "id": 2041,
+          "slot": "Torse",
+          "name": "Tunique de la marche de l'Ouest",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132722.jpg"
+        },
+        {
+          "id": 274042,
+          "slot": "Taille",
+          "name": "Ceinture d’arnaque",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg"
+        },
+        {
+          "id": 9624,
+          "slot": "Jambes",
+          "name": "Chausses du coureur",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg"
+        },
+        {
+          "id": 6601,
+          "slot": "Pieds",
+          "name": "Bottes de derviche de brigandage",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132537.jpg"
+        },
+        {
+          "id": 270032,
+          "slot": "Poignets",
+          "name": "Garde-bras de la secte",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132611.jpg"
+        },
+        {
+          "id": 3754,
+          "slot": "Mains",
+          "name": "Gants de berger",
+          "level": null,
+          "quality": "Inhabituel",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132955.jpg"
+        },
+        {
+          "id": 270053,
+          "slot": "1er anneau",
+          "name": "Anneau de la ruine",
+          "level": null,
+          "quality": "Inhabituel",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133350.jpg"
+        },
+        {
+          "id": 277210,
+          "slot": "2e anneau",
+          "name": "Chevalière de Bois-du-Bûcher",
+          "level": null,
+          "quality": "Rare",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133344.jpg"
+        },
+        {
+          "id": 273298,
+          "slot": "1er bijou",
+          "name": "Longue-vue de Mirette",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134440.jpg"
+        },
+        {
+          "id": 280766,
+          "slot": "2e bijou",
+          "name": "Sacoche de potions",
+          "level": null,
+          "quality": "Inhabituel",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
+        },
+        {
+          "id": 2805,
+          "slot": "Dos",
+          "name": "Cape en fourrure de yéti",
+          "level": null,
+          "quality": "Inhabituel",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133756.jpg"
+        },
+        {
+          "id": 9453,
+          "slot": "Main droite",
+          "name": "Vengeresse empoisonnée",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135638.jpg"
+        },
+        {
+          "id": 281314,
+          "slot": "Main gauche",
+          "name": "Croc de Dragon soumis",
+          "level": null,
+          "quality": "Rare",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135637.jpg"
+        },
+        {
+          "id": 273033,
+          "slot": "À distance",
+          "name": "Arbalète à répétition pointetombe",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135535.jpg"
+        }
+      ],
+      "rank": 4,
+      "rankName": "Reroll"
+    },
+    {
+      "name": "Frank",
+      "displayName": "Frank Cåstle",
+      "armorySlug": "frank-cåstle",
+      "level": 34,
+      "className": "Chasseur",
+      "raceName": "Humain",
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6947/70/63486278-avatar.jpg",
+      "professions": [
+        "Enchanting (155/225)",
+        "Herbalism (170/225)"
+      ],
+      "equipment": [
+        {
+          "id": 9859,
+          "slot": "Tête",
+          "name": "Coiffe d'archer de brigandage",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133117.jpg"
+        },
+        {
+          "id": 273049,
+          "slot": "Cou",
+          "name": "Pendentif à facettes d’archimagistère",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/466975.jpg"
+        },
+        {
+          "id": 273047,
+          "slot": "Epaules",
+          "name": "Protège-épaules cristallins instables",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg"
+        },
+        {
+          "id": 2575,
+          "slot": "Chemise",
+          "name": "Chemise rouge en lin",
+          "level": null,
+          "quality": "Commun",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135029.jpg"
+        },
+        {
+          "id": 273038,
+          "slot": "Torse",
+          "name": "Atours du déchu Gangrécorce",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135013.jpg"
+        },
+        {
+          "id": 3562,
+          "slot": "Taille",
+          "name": "Ceinture de justification",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132494.jpg"
+        },
+        {
+          "id": 281309,
+          "slot": "Jambes",
+          "name": "Bermuda de tranchegueule",
+          "level": null,
+          "quality": "Inhabituel",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg"
+        },
+        {
+          "id": 10402,
+          "slot": "Pieds",
+          "name": "Bottes défias noircies",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
+        },
+        {
+          "id": 4259,
+          "slot": "Poignets",
+          "name": "Brassards verts en cuir",
+          "level": null,
+          "quality": "Inhabituel",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132611.jpg"
+        },
+        {
+          "id": 3754,
+          "slot": "Mains",
+          "name": "Gants de berger",
+          "level": null,
+          "quality": "Inhabituel",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132955.jpg"
+        },
+        {
+          "id": 2933,
+          "slot": "1er anneau",
+          "name": "Sceau de Wrynn",
+          "level": null,
+          "quality": "Rare",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg"
+        },
+        {
+          "id": 1076,
+          "slot": "2e anneau",
+          "name": "Anneau du renégat défias",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133344.jpg"
+        },
+        {
+          "id": 280766,
+          "slot": "1er bijou",
+          "name": "Sacoche de potions",
+          "level": null,
+          "quality": "Inhabituel",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg"
+        },
+        {
+          "id": 271716,
+          "slot": "Dos",
+          "name": "Cape anti-poussière de la Ligue des explorateurs",
+          "level": null,
+          "quality": "Rare",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133773.jpg"
+        },
+        {
+          "id": 5200,
+          "slot": "Main droite",
+          "name": "Harpon de perforation",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135130.jpg"
+        },
+        {
+          "id": 13037,
+          "slot": "À distance",
+          "name": "Dardeur cristallin",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135533.jpg"
+        },
+        {
+          "id": 3030,
+          "slot": "Munitions",
+          "name": "Flèche rasoir",
+          "level": null,
+          "quality": "Commun",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132382.jpg"
+        }
+      ],
+      "rank": 4,
+      "rankName": "Reroll"
+    },
+    {
+      "name": "Mini",
+      "displayName": "Mini Bimbim",
+      "armorySlug": "mini-bimbim",
+      "level": 25,
+      "className": "Chasseur",
+      "raceName": "Éolide de l’Ordre suprême",
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/98/87046242-avatar.jpg",
+      "professions": [
+        "Alchemy (150/150)",
+        "Herbalism (105/150)"
+      ],
+      "equipment": [
+        {
+          "id": 273088,
+          "slot": "Cou",
+          "name": "Kaléidoscope d’œil de serpent",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133884.jpg"
+        },
+        {
+          "id": 10657,
+          "slot": "Epaules",
+          "name": "Mantelet de Talbar",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135040.jpg"
+        },
+        {
+          "id": 271668,
+          "slot": "Chemise",
+          "name": "Chemise de survivaliste de Thendal",
+          "level": null,
+          "quality": "Commun",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7813752.jpg"
+        },
+        {
+          "id": 2041,
+          "slot": "Torse",
+          "name": "Tunique de la marche de l'Ouest",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132722.jpg"
+        },
+        {
+          "id": 6581,
+          "slot": "Taille",
+          "name": "Ceinture de l'éclaireur du singe",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132505.jpg"
+        },
+        {
+          "id": 270260,
+          "slot": "Jambes",
+          "name": "Jambières de Dirgehammer",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg"
+        },
+        {
+          "id": 2987,
+          "slot": "Pieds",
+          "name": "Bottes en cuir gravé",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
+        },
+        {
+          "id": 270015,
+          "slot": "Poignets",
+          "name": "Bracières de sicaire",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg"
+        },
+        {
+          "id": 2976,
+          "slot": "Mains",
+          "name": "Gants de chasse",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132939.jpg"
+        },
+        {
+          "id": 284715,
+          "slot": "1er anneau",
+          "name": "Bague de second",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
+        },
+        {
+          "id": 279867,
+          "slot": "2e anneau",
+          "name": "Chevalière du baron abattu",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133361.jpg"
+        },
+        {
+          "id": 6449,
+          "slot": "Dos",
+          "name": "Cape en écailles de lézard luminescentes",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132656.jpg"
+        },
+        {
+          "id": 5200,
+          "slot": "Main droite",
+          "name": "Harpon de perforation",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135130.jpg"
+        },
+        {
+          "id": 13136,
+          "slot": "À distance",
+          "name": "Sarbacane du petit Timmy",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135617.jpg"
+        },
+        {
+          "id": 2519,
+          "slot": "Munitions",
+          "name": "Balle lourde",
+          "level": null,
+          "quality": "Commun",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132384.jpg"
+        }
+      ],
+      "rank": 4,
+      "rankName": "Reroll"
     }
   ]
 }
