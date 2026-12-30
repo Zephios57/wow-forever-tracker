@@ -170,7 +170,8 @@
         }
       ],
       "rank": 2,
-      "rankName": "Raider"
+      "rankName": "Raider",
+      "role": "dps"
     },
     {
       "name": "Christae",
@@ -331,7 +332,8 @@
         }
       ],
       "rank": 2,
-      "rankName": "Raider"
+      "rankName": "Raider",
+      "role": "dps"
     },
     {
       "name": "Coccinae",
@@ -492,7 +494,8 @@
         }
       ],
       "rank": 2,
-      "rankName": "Raider"
+      "rankName": "Raider",
+      "role": "dps"
     },
     {
       "name": "Esluet",
@@ -653,7 +656,8 @@
         }
       ],
       "rank": 2,
-      "rankName": "Raider"
+      "rankName": "Raider",
+      "role": "heal"
     },
     {
       "name": "Maghrea",
@@ -814,7 +818,8 @@
         }
       ],
       "rank": 2,
-      "rankName": "Raider"
+      "rankName": "Raider",
+      "role": "dps"
     },
     {
       "name": "Malo",
@@ -991,7 +996,8 @@
         }
       ],
       "rank": 2,
-      "rankName": "Raider"
+      "rankName": "Raider",
+      "role": "dps"
     },
     {
       "name": "Minishae",
@@ -1144,7 +1150,8 @@
         }
       ],
       "rank": 2,
-      "rankName": "Raider"
+      "rankName": "Raider",
+      "role": "dps"
     },
     {
       "name": "Pyoro",
@@ -1297,7 +1304,8 @@
         }
       ],
       "rank": 2,
-      "rankName": "Raider"
+      "rankName": "Raider",
+      "role": "heal"
     },
     {
       "name": "Shilae",
@@ -1458,7 +1466,8 @@
         }
       ],
       "rank": 2,
-      "rankName": "Raider"
+      "rankName": "Raider",
+      "role": "dps"
     },
     {
       "name": "Yuna",
@@ -1635,7 +1644,8 @@
         }
       ],
       "rank": 2,
-      "rankName": "Raider"
+      "rankName": "Raider",
+      "role": "tank"
     },
     {
       "name": "Zephios",
@@ -1796,7 +1806,8 @@
         }
       ],
       "rank": 0,
-      "rankName": "Maître de guilde"
+      "rankName": "Maître de guilde",
+      "role": "heal"
     },
     {
       "name": "Satanfer",
@@ -1941,7 +1952,8 @@
         }
       ],
       "rank": 4,
-      "rankName": "Reroll"
+      "rankName": "Reroll",
+      "role": "dps"
     },
     {
       "name": "Balkany",
@@ -2102,7 +2114,8 @@
         }
       ],
       "rank": 4,
-      "rankName": "Reroll"
+      "rankName": "Reroll",
+      "role": "dps"
     },
     {
       "name": "Frank",
@@ -2255,7 +2268,8 @@
         }
       ],
       "rank": 4,
-      "rankName": "Reroll"
+      "rankName": "Reroll",
+      "role": "dps"
     },
     {
       "name": "Mini",
@@ -2392,7 +2406,8 @@
         }
       ],
       "rank": 4,
-      "rankName": "Reroll"
+      "rankName": "Reroll",
+      "role": "dps"
     }
   ]
 }
