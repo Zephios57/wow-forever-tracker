@@ -1,7 +1,7 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": "2026-12-30T12:37:35.274319+00:00",
+  "updatedAt": "2026-12-30T13:23:56.910675+00:00",
   "members": [
     {
       "name": "Amérator",
@@ -934,12 +934,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg"
         },
         {
-          "id": 11122,
+          "id": 22321,
           "slot": "2e bijou",
-          "name": "Carotte et bâton",
+          "name": "Coeur de Wyrmthalak",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134084.jpg"
         },
         {
           "id": 22269,
@@ -1007,25 +1007,25 @@
       ],
       "equipment": [
         {
-          "id": 227002,
+          "id": 227013,
           "slot": "Tête",
-          "name": "Coiffe des Cinq tonnerres",
+          "name": "Couronne des Cinq tonnerres",
           "level": null,
           "quality": null,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133072.jpg"
         },
         {
-          "id": 22150,
+          "id": 15411,
           "slot": "Cou",
-          "name": "Perles de puissance ogre",
+          "name": "Marque de Fordring",
           "level": null,
-          "quality": "Rare",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133280.jpg"
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg"
         },
         {
-          "id": 227003,
+          "id": 227011,
           "slot": "Epaules",
-          "name": "Espauliers des Cinq tonnerres",
+          "name": "Mantelet des Cinq tonnerres",
           "level": null,
           "quality": null,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135060.jpg"
@@ -1039,51 +1039,51 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135020.jpg"
         },
         {
-          "id": 227024,
+          "id": 227016,
           "slot": "Torse",
-          "name": "Anneaux des Cinq tonnerres",
+          "name": "Tunique des Cinq tonnerres",
           "level": null,
           "quality": null,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132633.jpg"
         },
         {
-          "id": 227018,
+          "id": 227010,
           "slot": "Taille",
-          "name": "Ceinturon des Cinq tonnerres",
+          "name": "Écharpe des Cinq tonnerres",
           "level": null,
           "quality": null,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132505.jpg"
         },
         {
-          "id": 252606,
+          "id": 227012,
           "slot": "Jambes",
-          "name": "Jambières en écailles de scorpide immaculées",
+          "name": "Jambières des Cinq tonnerres",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg"
+        },
+        {
+          "id": 274183,
+          "slot": "Pieds",
+          "name": "Bottes de qualité de chevalier-champion en mailles plates",
           "level": null,
           "quality": "Epique",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/367075.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132587.jpg"
         },
         {
-          "id": 278274,
-          "slot": "Pieds",
-          "name": "Souliers monte-sommets",
-          "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132564.jpg"
-        },
-        {
-          "id": 227017,
+          "id": 274186,
           "slot": "Poignets",
-          "name": "Poignets des Cinq tonnerres",
+          "name": "Brassards de qualité de chevalier-capitaine en mailles plates",
           "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132601.jpg"
+          "quality": "Epique",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132615.jpg"
         },
         {
-          "id": 227022,
+          "id": 274184,
           "slot": "Mains",
-          "name": "Poings des Cinq tonnerres",
+          "name": "Gantelets de qualité de lieutenant-commandant en mailles plates",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132945.jpg"
         },
         {
@@ -1103,12 +1103,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133377.jpg"
         },
         {
-          "id": 11815,
+          "id": 274445,
           "slot": "1er bijou",
-          "name": "Main de justice",
+          "name": "Insigne supérieur de l’Alliance",
           "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg"
+          "quality": "Rare",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg"
         },
         {
           "id": 13965,
@@ -1127,12 +1127,20 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg"
         },
         {
-          "id": 19323,
+          "id": 287034,
           "slot": "Main droite",
-          "name": "La Force irrésistible",
+          "name": "Lame de subjugueur de bosquet",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg"
+        },
+        {
+          "id": 19312,
+          "slot": "Main gauche",
+          "name": "Lei du Donneur de vie",
           "level": null,
           "quality": "Epique",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133050.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133941.jpg"
         },
         {
           "id": 272432,
