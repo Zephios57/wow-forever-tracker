@@ -1,7 +1,7 @@
 {
   "guild": "Too Old Forever",
-  "updatedAt": "2026-12-31T05:22:13.548876+00:00",
-  "source": "Blizzard character raid encounters",
+  "updatedAt": "2026-12-31T05:51:51.545Z",
+  "source": "Mise à jour manuelle de la progression du Sommet d’Hyjal",
   "scope": "guild-roster",
   "checkedCharacters": 18,
   "unavailableCharacters": 0,
@@ -20,9 +20,21 @@
       "killed": 7
     },
     "hyjal": {
-      "defeated": [],
+      "defeated": [
+        "Bandalar",
+        "Ancient of Decay",
+        "Time-Lost Battalion",
+        "Sylvestris Dusksong",
+        "Old Gloomlurker",
+        "Gharalis the Abyssal",
+        "Kathris the Haunted",
+        "Anara Chillwind",
+        "Elder Minderel",
+        "Tracker Stillwind",
+        "Council of Thorns"
+      ],
       "total": 13,
-      "killed": 0
+      "killed": 11
     }
   }
 }
