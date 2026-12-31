@@ -108,18 +108,22 @@ hyjal:{bosses:["Bandalar","Ancient of Decay","Time-Lost Battalion","Sylvestris D
 };
 // Portraits officiels des modèles de boss WoW Forever (NPC IDs).
 const bossPortraits={
-"chillhowl":259867,"eldertangleclaw":259904,"khaliththedreadspinner":259902,
-"wellofsorrow":259866,"amethrax":259907,"dellynarsongwood":259911,
-"ravusanddarlissa":259905,"sonyadarkhallow":259912,
-"bandalar":249790,"ancientofdecay":250076,"oldgloomlurker":250070,
-"kathristhehaunted":250077,"anarachillwind":249787,"trackerstillwind":250074,
+// Barrow Deeps — identifiants PNJ vérifiés dans la base WoW Forever.
+"chillhowl":259867,"khaliththedreadspinner":259902,"wellofsorrow":259866,
+"amethrax":259907,"eldertangleclaw":259904,"ravusanddarlissa":259905,
+"dellynarsongwood":259911,"sonyadarkhallow":259912,
+// Sommet d'Hyjal.
+"bandalar":249790,"ancientofdecay":250076,"timelostbattalion":250081,
+"sylvestrisdusksong":257638,"oldgloomlurker":250070,"gharalistheabyssal":250075,
+"kathristhehaunted":250077,"anarachillwind":249787,"elderminderel":253861,
+"trackerstillwind":250074,"councilofthorns":250082,"nythusthedreambound":250078,
 "thewildking":250079
 };
 const norm=s=>String(s||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
 const fmt=n=>Number(n||0).toLocaleString("fr-FR");
 Object.entries(raids).forEach(([id,raid])=>{
 const list=document.getElementById(id+"-bosses");
-if(list)list.innerHTML=raid.bosses.map((name,i)=>{const key=norm(name),npc=bossPortraits[key],portrait=npc?'https://wow.zamimg.com/modelviewer/live/webthumbs/npc/'+npc+'.jpg':(id==='hyjal'?'https://mmonster.co/media/7d/58/58/1796987727/wow-forever-hyjal-summit-bandalar-6dfccb.webp':'https://sogamers.id/uploads/artikel/barrow-deeps-raid-wow-forever.webp?h=675&w=1200');return '<div class="boss-item" data-index="'+(i+1)+'" data-boss="'+key+'"><img class="boss-portrait" src="'+portrait+'" alt="Portrait de '+name+'" loading="lazy"><span class="boss-name">'+name+'</span></div>';}).join("");
+if(list)list.innerHTML=raid.bosses.map((name,i)=>{const key=norm(name),npc=bossPortraits[key],portrait=npc?'https://wow.zamimg.com/images/wow/npcs/zoom/'+npc+'.jpg':'https://wow.zamimg.com/images/wow/icons/large/inv_misc_questionmark.jpg';return '<div class="boss-item" data-index="'+(i+1)+'" data-boss="'+key+'"><img class="boss-portrait" src="'+portrait+'" alt="Portrait de '+name+'" loading="lazy"><span class="boss-name">'+name+'</span></div>';}).join("");
 });
 try{
 const response=await fetch("./progression.json?"+Date.now());
