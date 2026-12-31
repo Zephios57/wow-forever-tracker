@@ -1,7 +1,7 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": "2026-12-30T23:03:12.036540+00:00",
+  "updatedAt": "2026-12-31T01:28:32.409632+00:00",
   "members": [
     {
       "name": "Alcatras",
@@ -57,12 +57,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132738.jpg"
         },
         {
-          "id": 272403,
+          "id": 278303,
           "slot": "Taille",
-          "name": "Sangle des vaillants",
+          "name": "Ceinturon d’étoile fracassante",
           "level": null,
-          "quality": "Epique",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132522.jpg"
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699244.jpg"
         },
         {
           "id": 226868,
@@ -306,12 +306,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/321487.jpg"
         },
         {
-          "id": 272411,
+          "id": 278270,
           "slot": "Dos",
-          "name": "Cape en tisse-arcane",
+          "name": "Drapé de décomposition",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7583598.jpg"
         },
         {
           "id": 18048,
@@ -644,12 +644,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg"
         },
         {
-          "id": 647,
+          "id": 278217,
           "slot": "Main droite",
-          "name": "Destin",
+          "name": "Wyr’raendor, le Fendoir à pourriture",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957675.jpg"
         },
         {
           "id": 23203,
@@ -733,12 +733,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132519.jpg"
         },
         {
-          "id": 250526,
+          "id": 250600,
           "slot": "Jambes",
-          "name": "Jambières d’acolyte en anneaux argentés",
+          "name": "Cuissards de martyr",
           "level": null,
-          "quality": "Rare",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134662.jpg"
+          "quality": "Epique",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134697.jpg"
         },
         {
           "id": 12021,
@@ -862,12 +862,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg"
         },
         {
-          "id": 13358,
+          "id": 12927,
           "slot": "Epaules",
-          "name": "Epaulières Langue-de-wyrm",
+          "name": "Epaulières de précision",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135055.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135041.jpg"
         },
         {
           "id": 5107,
@@ -910,12 +910,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132585.jpg"
         },
         {
-          "id": 13211,
+          "id": 278435,
           "slot": "Poignets",
-          "name": "Brassards griffes-tranchantes",
+          "name": "Poignets des abysses",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7583588.jpg"
         },
         {
           "id": 18368,
@@ -990,12 +990,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133770.jpg"
         },
         {
-          "id": 11285,
+          "id": 12654,
           "slot": "Munitions",
-          "name": "Flèche barbelée",
+          "name": "Tir maudit",
           "level": null,
-          "quality": "Commun",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg"
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132169.jpg"
         }
       ],
       "rank": 2,
@@ -1264,12 +1264,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
         },
         {
-          "id": 13098,
+          "id": 278433,
           "slot": "2e anneau",
-          "name": "Anneau de puissance mortelle",
+          "name": "Boucle d’échos retentissants",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133360.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133381.jpg"
         },
         {
           "id": 13965,
@@ -1353,27 +1353,27 @@
       ],
       "equipment": [
         {
-          "id": 227002,
+          "id": 274188,
           "slot": "Tête",
-          "name": "Coiffe des Cinq tonnerres",
+          "name": "Heaume de qualité de grand maréchal en mailles plates",
           "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133072.jpg"
+          "quality": "Epique",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133077.jpg"
         },
         {
-          "id": 22150,
+          "id": 15411,
           "slot": "Cou",
-          "name": "Perles de puissance ogre",
-          "level": null,
-          "quality": "Rare",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133280.jpg"
-        },
-        {
-          "id": 227003,
-          "slot": "Epaules",
-          "name": "Espauliers des Cinq tonnerres",
+          "name": "Marque de Fordring",
           "level": null,
           "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg"
+        },
+        {
+          "id": 274190,
+          "slot": "Epaules",
+          "name": "Spallières de qualité de maréchal en mailles plates",
+          "level": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135060.jpg"
         },
         {
@@ -1385,51 +1385,51 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135020.jpg"
         },
         {
-          "id": 227024,
+          "id": 274187,
           "slot": "Torse",
-          "name": "Anneaux des Cinq tonnerres",
+          "name": "Cotte de mailles plates de qualité de grand maréchal",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132633.jpg"
         },
         {
-          "id": 227018,
+          "id": 274185,
           "slot": "Taille",
-          "name": "Ceinturon des Cinq tonnerres",
-          "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132505.jpg"
-        },
-        {
-          "id": 252606,
-          "slot": "Jambes",
-          "name": "Jambières en écailles de scorpide immaculées",
+          "name": "Baudrier de qualité de chevalier-capitaine en mailles plates",
           "level": null,
           "quality": "Epique",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/367075.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132503.jpg"
         },
         {
-          "id": 278274,
+          "id": 274189,
+          "slot": "Jambes",
+          "name": "Jambières de qualité de maréchal en mailles plates",
+          "level": null,
+          "quality": "Epique",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134667.jpg"
+        },
+        {
+          "id": 274183,
           "slot": "Pieds",
-          "name": "Souliers monte-sommets",
+          "name": "Bottes de qualité de chevalier-champion en mailles plates",
           "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132564.jpg"
+          "quality": "Epique",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132587.jpg"
         },
         {
-          "id": 227017,
+          "id": 274186,
           "slot": "Poignets",
-          "name": "Poignets des Cinq tonnerres",
+          "name": "Brassards de qualité de chevalier-capitaine en mailles plates",
           "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132601.jpg"
+          "quality": "Epique",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132615.jpg"
         },
         {
-          "id": 227022,
+          "id": 274184,
           "slot": "Mains",
-          "name": "Poings des Cinq tonnerres",
+          "name": "Gantelets de qualité de lieutenant-commandant en mailles plates",
           "level": null,
-          "quality": null,
+          "quality": "Epique",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132945.jpg"
         },
         {
@@ -1457,12 +1457,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg"
         },
         {
-          "id": 13965,
+          "id": 274445,
           "slot": "2e bijou",
-          "name": "Plaque de Blackhand",
+          "name": "Insigne supérieur de l’Alliance",
           "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg"
+          "quality": "Rare",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg"
         },
         {
           "id": 272411,
@@ -1551,7 +1551,7 @@
           "name": "Kilt des Cinq tonnerres",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg"
+          "icon": null
         },
         {
           "id": 22231,
@@ -1562,12 +1562,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132559.jpg"
         },
         {
-          "id": 12966,
+          "id": 278458,
           "slot": "Poignets",
-          "name": "Garde-bras de la brume noire",
+          "name": "Brassards de l’ordre naturel",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132615.jpg"
         },
         {
           "id": 227006,
@@ -1683,12 +1683,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135043.jpg"
         },
         {
-          "id": 226886,
+          "id": 278275,
           "slot": "Torse",
-          "name": "Tunique de belluaire",
+          "name": "Thorax du serment rompu",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132625.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132627.jpg"
         },
         {
           "id": 272397,
@@ -1747,20 +1747,20 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
         },
         {
-          "id": 13965,
-          "slot": "1er bijou",
-          "name": "Plaque de Blackhand",
-          "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg"
-        },
-        {
           "id": 22321,
-          "slot": "2e bijou",
+          "slot": "1er bijou",
           "name": "Coeur de Wyrmthalak",
           "level": null,
           "quality": null,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134084.jpg"
+        },
+        {
+          "id": 13209,
+          "slot": "2e bijou",
+          "name": "Sceau de l'Aube",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133612.jpg"
         },
         {
           "id": 13340,
@@ -1795,12 +1795,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7941422.jpg"
         },
         {
-          "id": 11285,
+          "id": 19316,
           "slot": "Munitions",
-          "name": "Flèche barbelée",
+          "name": "Flèche de glace",
           "level": null,
-          "quality": "Commun",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg"
+          "quality": "Inhabituel",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135855.jpg"
         }
       ],
       "rank": 2,
