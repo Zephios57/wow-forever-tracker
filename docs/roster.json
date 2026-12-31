@@ -1,7 +1,7 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": "2026-12-31T17:13:08.811245+00:00",
+  "updatedAt": "2026-12-31T19:10:41.054924+00:00",
   "members": [
     {
       "name": "Alcatras",
@@ -17,20 +17,20 @@
       ],
       "equipment": [
         {
-          "id": 16731,
+          "id": 20521,
           "slot": "Tête",
-          "name": "Casque de vaillance",
+          "name": "Visière de fureur",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133070.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133069.jpg"
         },
         {
-          "id": 17044,
+          "id": 22150,
           "slot": "Cou",
-          "name": "Volonté du Martyr",
+          "name": "Perles de puissance ogre",
           "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg"
+          "quality": "Rare",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133280.jpg"
         },
         {
           "id": 226867,
@@ -97,12 +97,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg"
         },
         {
-          "id": 12548,
+          "id": 275971,
           "slot": "1er anneau",
-          "name": "Volonté de Magni",
+          "name": "Chevalière de vigilance d’initiation",
           "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg"
+          "quality": "Rare",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133352.jpg"
         },
         {
           "id": 13098,
@@ -1618,20 +1618,20 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133377.jpg"
         },
         {
-          "id": 11815,
-          "slot": "1er bijou",
-          "name": "Main de justice",
-          "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg"
-        },
-        {
           "id": 274445,
-          "slot": "2e bijou",
+          "slot": "1er bijou",
           "name": "Insigne supérieur de l’Alliance",
           "level": null,
           "quality": "Rare",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg"
+        },
+        {
+          "id": 11815,
+          "slot": "2e bijou",
+          "name": "Main de justice",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg"
         },
         {
           "id": 272411,
@@ -1642,12 +1642,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg"
         },
         {
-          "id": 19323,
+          "id": 272858,
           "slot": "Main droite",
-          "name": "La Force irrésistible",
+          "name": "Démolisseur de qualité de connétable",
           "level": null,
           "quality": "Epique",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133050.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133060.jpg"
         },
         {
           "id": 272432,
@@ -2158,140 +2158,132 @@
       ],
       "equipment": [
         {
-          "id": 252561,
+          "id": 13404,
           "slot": "Tête",
-          "name": "Couronne vivante",
+          "name": "Masque du Condamné",
           "level": null,
-          "quality": "Epique",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133134.jpg"
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133693.jpg"
         },
         {
-          "id": 18723,
+          "id": 13177,
           "slot": "Cou",
-          "name": "Chaîne de cou animée",
+          "name": "Talisman d'évasion",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133288.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133279.jpg"
         },
         {
-          "id": 22405,
+          "id": 279879,
           "slot": "Epaules",
-          "name": "Mantelet de la Croisade écarlate",
+          "name": "Épaulettes gravées de runes",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135033.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135056.jpg"
         },
         {
-          "id": 13346,
+          "id": 13944,
           "slot": "Torse",
-          "name": "Robe de l'exalté",
+          "name": "Cuirasse de la pierre tombale",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132649.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132639.jpg"
         },
         {
-          "id": 226780,
+          "id": 226797,
           "slot": "Taille",
-          "name": "Corde Cœur-Farouche",
+          "name": "Sangle Cœur-Farouche",
           "level": null,
           "quality": null,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132504.jpg"
         },
         {
-          "id": 252486,
+          "id": 14638,
           "slot": "Jambes",
-          "name": "Jambières en plumacier",
-          "level": null,
-          "quality": "Epique",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134651.jpg"
-        },
-        {
-          "id": 22247,
-          "slot": "Pieds",
-          "name": "Bottes de guérisseur miraculeux",
+          "name": "Jambières cadavériques",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132560.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134587.jpg"
         },
         {
-          "id": 226782,
+          "id": 14641,
+          "slot": "Pieds",
+          "name": "Chausses cadavériques",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
+        },
+        {
+          "id": 226796,
           "slot": "Poignets",
-          "name": "Manchettes Cœur-Farouche",
+          "name": "Garde-poignets Cœur-Farouche",
           "level": null,
           "quality": null,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132608.jpg"
         },
         {
-          "id": 226784,
+          "id": 226802,
           "slot": "Mains",
-          "name": "Gantelets Cœur-Farouche",
+          "name": "Poignes Cœur-Farouche",
           "level": null,
           "quality": null,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132951.jpg"
         },
         {
-          "id": 275974,
+          "id": 276396,
           "slot": "1er anneau",
-          "name": "Chevalière de détermination de traque",
+          "name": "Sceau d’authenticité d’Ezra",
           "level": null,
-          "quality": "Rare",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133353.jpg"
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133363.jpg"
         },
         {
-          "id": 272407,
+          "id": 13373,
           "slot": "2e anneau",
-          "name": "Bague de Lumière bénie",
+          "name": "Anneau de chair",
           "level": null,
-          "quality": "Rare",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133402.jpg"
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133721.jpg"
         },
         {
-          "id": 19288,
+          "id": 13966,
           "slot": "1er bijou",
-          "name": "Carte de Sombrelune : Dragon bleu",
+          "name": "Marque de tyrannie",
           "level": null,
-          "quality": "Epique",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134484.jpg"
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133442.jpg"
         },
         {
-          "id": 272439,
+          "id": 12846,
           "slot": "2e bijou",
-          "name": "Champ de sérénité",
+          "name": "Brevet de l'Aube d'argent",
           "level": null,
-          "quality": "Rare",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/465877.jpg"
+          "quality": "Commun",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg"
         },
         {
-          "id": 18510,
+          "id": 13397,
           "slot": "Dos",
-          "name": "Peau du Fauve",
+          "name": "Cape de la gargouille peau-de-pierre",
           "level": null,
-          "quality": "Epique",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133753.jpg"
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133771.jpg"
         },
         {
-          "id": 13360,
+          "id": 280059,
           "slot": "Main droite",
-          "name": "Don des magi elfes",
+          "name": "Hallebarde lame-défense",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135651.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135131.jpg"
         },
         {
-          "id": 15805,
-          "slot": "Main gauche",
-          "name": "Rose de Pénélope",
-          "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133941.jpg"
-        },
-        {
-          "id": 272429,
+          "id": 23198,
           "slot": "À distance",
-          "name": "Idole de synthèse",
+          "name": "Idole de brutalité",
           "level": null,
-          "quality": "Rare",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132848.jpg"
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134912.jpg"
         },
         {
           "id": 275042,
