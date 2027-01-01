@@ -1,7 +1,7 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": "2027-01-01T09:12:53.952984+00:00",
+  "updatedAt": "2027-01-01T11:09:10.870384+00:00",
   "members": [
     {
       "name": "Alcatras",
@@ -25,20 +25,20 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133069.jpg"
         },
         {
-          "id": 275736,
+          "id": 22150,
           "slot": "Cou",
-          "name": "Corne de Ve’han",
+          "name": "Perles de puissance ogre",
           "level": null,
           "quality": "Rare",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134229.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133280.jpg"
         },
         {
-          "id": 226867,
+          "id": 12927,
           "slot": "Epaules",
-          "name": "Espauliers d’héroïsme",
+          "name": "Epaulières de précision",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135061.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135041.jpg"
         },
         {
           "id": 2575,
@@ -49,12 +49,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135029.jpg"
         },
         {
-          "id": 16730,
+          "id": 10775,
           "slot": "Torse",
-          "name": "Cuirasse de vaillance",
+          "name": "Carapace de Tuten'kash",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132738.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132743.jpg"
         },
         {
           "id": 278303,
@@ -65,28 +65,28 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699244.jpg"
         },
         {
-          "id": 226868,
+          "id": 280024,
           "slot": "Jambes",
-          "name": "Garde-jambes d’héroïsme",
+          "name": "Cuissards en cristal renforcé",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134677.jpg"
         },
         {
-          "id": 226871,
+          "id": 12021,
           "slot": "Pieds",
-          "name": "Solerets d’héroïsme",
+          "name": "Bottillons renforcés",
           "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132584.jpg"
+          "quality": "Rare",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132582.jpg"
         },
         {
-          "id": 226865,
+          "id": 12936,
           "slot": "Poignets",
-          "name": "Garde-poignets d’héroïsme",
+          "name": "Bracières du champ d'honneur",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132616.jpg"
         },
         {
           "id": 226870,
@@ -121,20 +121,20 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg"
         },
         {
-          "id": 272437,
+          "id": 13209,
           "slot": "2e bijou",
-          "name": "Assistant de combat adaptatif",
-          "level": null,
-          "quality": "Rare",
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/3610508.jpg"
-        },
-        {
-          "id": 12967,
-          "slot": "Dos",
-          "name": "Cape de la lune sanguine",
+          "name": "Sceau de l'Aube",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133612.jpg"
+        },
+        {
+          "id": 13340,
+          "slot": "Dos",
+          "name": "Cape du baron noir",
+          "level": null,
+          "quality": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg"
         },
         {
           "id": 280029,
@@ -145,12 +145,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132400.jpg"
         },
         {
-          "id": 278992,
+          "id": 280012,
           "slot": "Main gauche",
-          "name": "Bastion des saisons",
+          "name": "Serre de Tor’Rel",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7869438.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg"
         },
         {
           "id": 19107,
