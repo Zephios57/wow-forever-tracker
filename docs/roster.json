@@ -1,7 +1,7 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": "2027-01-01T15:09:08.657372+00:00",
+  "updatedAt": "2027-01-01T17:04:26.727671+00:00",
   "members": [
     {
       "name": "Alcatras",
@@ -2293,13 +2293,13 @@
       "name": "Satanfer",
       "displayName": "Satanfer Gentleman",
       "armorySlug": "satanfer-gentleman",
-      "level": 37,
+      "level": 38,
       "className": "Démoniste",
       "raceName": "Gnome",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6937/130/6269058-avatar.jpg",
       "professions": [
         "Alchemy (225/300)",
-        "Herbalism (241/300)"
+        "Herbalism (242/300)"
       ],
       "equipment": [
         {
