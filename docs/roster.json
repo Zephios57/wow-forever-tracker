@@ -1,7 +1,7 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": "2027-01-01T22:57:17.268302+00:00",
+  "updatedAt": "2027-01-02T01:28:36.706832+00:00",
   "members": [
     {
       "name": "Alcatras",
@@ -1179,7 +1179,7 @@
       "raceName": "Éolide de l’Ordre suprême",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6945/179/6289331-avatar.jpg",
       "professions": [
-        "Tailoring (273/300)",
+        "Tailoring (275/300)",
         "Herbalism (300/300)"
       ],
       "equipment": [
@@ -1256,12 +1256,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133365.jpg"
         },
         {
-          "id": 280451,
+          "id": 276395,
           "slot": "Mains",
-          "name": "Gants de fuse-mana",
+          "name": "Gants d’emballage de Grimm",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672596.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132957.jpg"
         },
         {
           "id": 12543,
@@ -1304,20 +1304,20 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg"
         },
         {
-          "id": 285094,
+          "id": 13937,
           "slot": "Main droite",
-          "name": "Canne à pêche ravagée",
+          "name": "Charge du maître",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132932.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133445.jpg"
         },
         {
-          "id": 5198,
+          "id": 280031,
           "slot": "À distance",
-          "name": "Bâton à touiller de Macaron",
+          "name": "Baguette lance-étincelle",
           "level": null,
           "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135139.jpg"
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135466.jpg"
         },
         {
           "id": 275042,
@@ -2309,7 +2309,7 @@
       "name": "Satanfer",
       "displayName": "Satanfer Gentleman",
       "armorySlug": "satanfer-gentleman",
-      "level": 38,
+      "level": 39,
       "className": "Démoniste",
       "raceName": "Gnome",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6937/130/6269058-avatar.jpg",
@@ -2718,7 +2718,7 @@
           "name": "Anneau du renégat défias",
           "level": null,
           "quality": null,
-          "icon": null
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133344.jpg"
         },
         {
           "id": 280766,
