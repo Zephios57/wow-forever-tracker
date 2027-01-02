@@ -1,7 +1,7 @@
 {
   "guild": "Too Old Forever",
   "region": "eu",
-  "updatedAt": "2027-01-02T15:00:25.028862+00:00",
+  "updatedAt": "2027-01-02T17:00:51.942126+00:00",
   "members": [
     {
       "name": "Alcatras",
@@ -2776,13 +2776,13 @@
       "name": "Mini",
       "displayName": "Mini Bimbim",
       "armorySlug": "mini-bimbim",
-      "level": 26,
+      "level": 27,
       "className": "Chasseur",
       "raceName": "Éolide de l’Ordre suprême",
       "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/98/87046242-avatar.jpg",
       "professions": [
         "Alchemy (150/150)",
-        "Herbalism (105/150)"
+        "Herbalism (111/150)"
       ],
       "equipment": [
         {
@@ -2794,12 +2794,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133884.jpg"
         },
         {
-          "id": 10657,
+          "id": 4252,
           "slot": "Epaules",
-          "name": "Mantelet de Talbar",
+          "name": "Epaulières noires en cuir",
           "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135040.jpg"
+          "quality": "Inhabituel",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135043.jpg"
         },
         {
           "id": 271668,
@@ -2826,12 +2826,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132505.jpg"
         },
         {
-          "id": 270260,
+          "id": 1310,
           "slot": "Jambes",
-          "name": "Jambières de Dirgehammer",
+          "name": "Pantalon de Smith",
           "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg"
+          "quality": "Inhabituel",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134582.jpg"
         },
         {
           "id": 2987,
@@ -2850,12 +2850,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg"
         },
         {
-          "id": 2976,
+          "id": 1302,
           "slot": "Mains",
-          "name": "Gants de chasse",
+          "name": "Gants de dragonnet noir",
           "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132939.jpg"
+          "quality": "Inhabituel",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132951.jpg"
         },
         {
           "id": 284715,
@@ -2866,12 +2866,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
         },
         {
-          "id": 279867,
+          "id": 2933,
           "slot": "2e anneau",
-          "name": "Chevalière du baron abattu",
+          "name": "Sceau de Wrynn",
           "level": null,
-          "quality": null,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133361.jpg"
+          "quality": "Rare",
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg"
         },
         {
           "id": 6449,
@@ -2898,9 +2898,9 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135617.jpg"
         },
         {
-          "id": 2519,
+          "id": 3033,
           "slot": "Munitions",
-          "name": "Balle lourde",
+          "name": "Balle dure",
           "level": null,
           "quality": "Commun",
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132384.jpg"
